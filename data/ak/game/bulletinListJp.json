@@ -5,6 +5,14 @@
   "data": {
     "list": [
       {
+        "cid": "1157",
+        "title": "データ更新\\nのお知らせ",
+        "category": 2,
+        "displayTime": "2026-11-29",
+        "updatedAt": 1795758596,
+        "sticky": false
+      },
+      {
         "cid": "7620",
         "title": "コラボ\\n復刻イベント",
         "category": 1,
