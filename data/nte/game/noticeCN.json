@@ -101,6 +101,31 @@
       ]
     },
     {
+      "Id": 2611301,
+      "NoticeIndex": 4,
+      "NoticeType": 0,
+      "NoticeTitle": "「淘方斯记」限时活动",
+      "NoticeSignature": "",
+      "IsHot": false,
+      "DisplayBeginTime": "",
+      "DisplayEndedTime": "",
+      "NoticeContent": [
+        {
+          "Type": "Image",
+          "Content": {
+            "DisplayText": "",
+            "ImgUrl": "https://serverlist2-yh.wmupd.com/notice_test5/pic/11.30taofangsi.jpg"
+          }
+        },
+        {
+          "Type": "Text",
+          "Content": {
+            "DisplayText": "\n<bold>●活动时间</>\n11月30日05:00-12月7日04:59\n\n<bold>●活动说明</>\n活动期间，参与「都市闲趣」并消耗都市活力，即可享受方斯产出翻倍福利，方斯翻倍上限为<red>700</>都市活力。"
+          }
+        }
+      ]
+    },
+    {
       "Id": 261124,
       "NoticeIndex": 5,
       "NoticeType": 0,
@@ -146,31 +171,6 @@
           "Type": "Text",
           "Content": {
             "DisplayText": "\n从一辆货车，到一座城市。\n\n<bold>●活动时间</>\n11月5日版本更新后-12月17日05:59\n\n<bold>●活动奖励</>\n活动期间，参与活动并完成限时任务并可获得活动货币「库霸」，完成全部限时任务可获得名片「远大理想」，前往活动商店可兑换车辆「C001」、称号「海特洛单王」、手机壳「好评多多」、手机壁纸「下一单！」、头像「酷霸」、头像框「店长驾到」、捏造骰子等奖励；\n提升商誉等级还可获得车辆「Ori-LV03」、环石、浮冰影券、特级猎人攻略、混沌染剂等奖励。"
-          }
-        }
-      ]
-    },
-    {
-      "Id": 2611301,
-      "NoticeIndex": 7,
-      "NoticeType": 0,
-      "NoticeTitle": "「淘方斯记」限时活动",
-      "NoticeSignature": "",
-      "IsHot": false,
-      "DisplayBeginTime": "",
-      "DisplayEndedTime": "",
-      "NoticeContent": [
-        {
-          "Type": "Image",
-          "Content": {
-            "DisplayText": "",
-            "ImgUrl": "https://serverlist2-yh.wmupd.com/notice_test5/pic/11.30taofangsi.jpg"
-          }
-        },
-        {
-          "Type": "Text",
-          "Content": {
-            "DisplayText": "\n<bold>●活动时间</>\n11月30日05:00-12月7日04:59\n\n<bold>●活动说明</>\n活动期间，参与「都市闲趣」并消耗都市活力，即可享受方斯产出翻倍福利，方斯翻倍上限为<red>700</>都市活力。"
           }
         }
       ]
@@ -271,31 +271,6 @@
           "Type": "Text",
           "Content": {
             "DisplayText": "\n「追猎特刊」弧盘研募计划即将开启，当期限定S级弧盘「众人追寻之物」获取概率提升！\n\n<bold>●研募计划开放时间</>\n2026/11/26 更新维护后~2026/12/17 5:59（服务器时间）\n\n<bold>●研募计划开放条件</>\n完成正篇任务「序章 - 全新的目的地 - 前往『伊波恩古董店』」\n\n<bold>●研募计划说明</>\n1.「追猎特刊」研募计划限时开启，消耗「三重钥匙」或「追猎钥匙」参与本期弧盘研募计划并获取当期计划奖励。\n2. 活动期间，限定<red>S级弧盘「众人追寻之物」</>的获取概率将大幅提升！\n3. 「追猎特刊」研募计划的研募类型为「限定特刊」，开启1次「限定特刊」共计可获得10个任意品质的弧盘奖励。\n4. 所有「限定特刊」中获取弧盘的保底次数<red>完全共享</>。\n5.「追猎特刊」研募计划中，<red>至多6次</>研募必定能通过保底获得S级弧盘，<red>至多8次</>研募必能通过保底获取当期限定S级弧盘「众人追寻之物」。该研募保底次数将永久累计并可以<red>继承</>至其他「限定特刊」中。\n6.限定S级弧盘「众人追寻之物」仅可在「追猎特刊」研募计划中获得，活动结束后暂无获取途径。\n\n*更多详情，请前往游戏内「弧盘商店」-「弧盘研募计划」查看。"
-          }
-        }
-      ]
-    },
-    {
-      "Id": 1113,
-      "NoticeIndex": 11,
-      "NoticeType": 0,
-      "NoticeTitle": "「夺金大作战」限时活动",
-      "NoticeSignature": "",
-      "IsHot": false,
-      "DisplayBeginTime": "",
-      "DisplayEndedTime": "",
-      "NoticeContent": [
-        {
-          "Type": "Image",
-          "Content": {
-            "DisplayText": "",
-            "ImgUrl": "https://serverlist2-yh.wmupd.com/notice_test5/pic/11.16duojin.jpg"
-          }
-        },
-        {
-          "Type": "Text",
-          "Content": {
-            "DisplayText": "\n<bold>●活动时间</>\n11月16日05:00-11月30日04:59\n\n<bold>●活动说明</>\n活动期间，在「粉爪大劫案」中方斯的获取效率提升为2倍。"
           }
         }
       ]
@@ -491,31 +466,6 @@
           "Type": "Text",
           "Content": {
             "DisplayText": "\n<bold>●抖音 · 创作激励计划</> \n前往【官方抖音-专区-精选活动】即可参与创作激励计划，具体参与方式详见页面说明。活动期间，挂载官方游戏手柄组件投稿，即有机会赢取现金奖励；带指定话题参与【角色征集】并达到活动要求的，还可额外获得现金奖励。"
-          }
-        }
-      ]
-    },
-    {
-      "Id": 1056,
-      "NoticeIndex": 5,
-      "NoticeType": 1,
-      "NoticeTitle": "《异环》X 炫迈联动已上线",
-      "NoticeSignature": "",
-      "IsHot": false,
-      "DisplayBeginTime": "",
-      "DisplayEndedTime": "",
-      "NoticeContent": [
-        {
-          "Type": "Image",
-          "Content": {
-            "DisplayText": "",
-            "ImgUrl": "https://serverlist2-yh.wmupd.com/notice_test5/pic/10.30-11.30xuanmai.jpeg"
-          }
-        },
-        {
-          "Type": "Text",
-          "Content": {
-            "DisplayText": "\n异能爆棚，根本停不下来！《异环》X炫迈联动现已开启！除线上联动售卖以外，鉴定师亦可前往海特洛任意2-Four便利店或普通售货机购买“炫迈“道具！\n\n*塔吉多的售货机、畅爽专卖售货机、咕比奇专卖售货机、鲍勃叔叔专卖售货机、噗卡糖果专卖售货机、番茄百分百专卖售货机将不含本道具\n\n更多详细规则及活动时间查看《异环》及Stride炫迈官方社媒账号情报公开！"
           }
         }
       ]
