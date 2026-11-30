@@ -24,29 +24,29 @@
       "testId": "68fb8e7129334956bbd24638"
     }
   },
-  "6ad2004f271d3c2dd7ed5188": {
-    "EndTimestamp": 1795752000,
-    "UniqueId": "6ad2004f271d3c2dd7ed5188",
+  "6b0d2253f5dcc1659040b2a8": {
+    "EndTimestamp": 1799380800,
+    "UniqueId": "6b0d2253f5dcc1659040b2a8",
     "event": {
-      "_id": "6ad2004f271d3c2dd7ed5188",
-      "_incrementId": 35,
+      "_id": "6b0d2253f5dcc1659040b2a8",
+      "_incrementId": 36,
       "content": [
         {
           "language": "CN",
-          "title": "「行于破晓」版本更新说明",
-          "titleBody": "「行于破晓」版本更新说明",
-          "titleUrl": "https://dna.yingxiong.com/news/list?id=15060&type=2522"
+          "title": "「汽笛为谁而鸣」版本更新说明",
+          "titleBody": "「汽笛为谁而鸣」版本更新说明",
+          "titleUrl": "https://dna.yingxiong.com/news/list?id=15159&type=2522"
         }
       ],
-      "date": "1792080000",
-      "effectiveTime": "1792123200271",
-      "expireTime": "1795752000831",
+      "date": "1795968000",
+      "effectiveTime": "1795752000942",
+      "expireTime": "1799380800599",
       "ggType": "0",
-      "name": "「行于破晓」版本更新说明",
-      "num": 69999,
+      "name": "「汽笛为谁而鸣」版本更新说明",
+      "num": 70000,
       "serviceType": "online",
       "shangcicaozuo": "3",
-      "testId": "6ad20043271d3c2dd7ed5187"
+      "testId": "6b0d208ff5dcc1659040b2a7"
     }
   },
   "metadata": {
