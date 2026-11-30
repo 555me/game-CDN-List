@@ -5,11 +5,19 @@
   "data": {
     "list": [
       {
-        "cid": "5705",
+        "cid": "3434",
+        "title": "中堅スカウト\\n12.1更新",
+        "category": 1,
+        "displayTime": "2026-11-30",
+        "updatedAt": 1795777993,
+        "sticky": false
+      },
+      {
+        "cid": "6876",
         "title": "炎に研がれし鋭刃",
         "category": 1,
-        "displayTime": "2026-11-29",
-        "updatedAt": 1795758871,
+        "displayTime": "2026-11-30",
+        "updatedAt": 1795758947,
         "sticky": false
       },
       {
