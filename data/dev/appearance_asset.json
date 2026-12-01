@@ -5676,6 +5676,264 @@
         "my_offset_y": 0
       }
     },
+    "3107": {
+      "game_role_id": 1512,
+      "url": "character/bce7e0e2-0720-435f-a8ef-3c574496046b.png",
+      "offset_x": 5,
+      "offset_y": 10,
+      "my_offset_x": -5,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/d69b6d87-729f-45c9-aae6-fc6b0423ed67.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/4e24c86e-71c0-4059-9377-0e0378302229.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/7cb8b2cb-f80b-4bd0-bbce-b4aad1925079.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/a47da85e-d1aa-4a87-b036-071359bff503.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/2292a77f-acf4-4ab9-826e-e5077c52337b.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      }
+    },
+    "3113": {
+      "game_role_id": 1312,
+      "url": "character/432b90ec-0527-477e-9e58-4990a1fe9a56.png",
+      "offset_x": 5,
+      "offset_y": 10,
+      "my_offset_x": -5,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/ce38520b-3b54-4750-a879-42e8c937bdc8.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/6aa670da-5bcd-4a0d-80d5-86c8f2d43261.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/7ecb5db6-8ef7-47a2-966c-6377956abe26.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/60103292-1d71-4c2a-912f-f5713d63ccca.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/0a353ef3-7182-4d34-aadc-d03580cde9ac.png",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      }
+    },
+    "3119": {
+      "game_role_id": 1512,
+      "url": "character/b115a363-a430-4998-b095-735fbe08051f.png",
+      "offset_x": -5,
+      "offset_y": 22,
+      "my_offset_x": 0,
+      "my_offset_y": -6,
+      "body1": {
+        "url": "character/c3d5367d-6d4c-451a-83bf-ef07abc0f96c.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      },
+      "head1": {
+        "url": "character/469d0c55-6f05-48eb-848a-d8ced1215261.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      },
+      "body2": {
+        "url": "character/0c0e3c88-e59c-4749-ae3a-194e19a85381.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      },
+      "head2": {
+        "url": "character/3b728329-752b-4b11-9b5d-ae733d5fd38e.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      },
+      "body3": {
+        "url": "character/f859c4ff-448b-4d40-8098-b66e2a35e1aa.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      }
+    },
+    "3125": {
+      "game_role_id": 1312,
+      "url": "character/face6102-41d3-4f7c-947c-b5ca1dd4ecbe.png",
+      "offset_x": -5,
+      "offset_y": 22,
+      "my_offset_x": 0,
+      "my_offset_y": -6,
+      "body1": {
+        "url": "character/bbda7f97-c775-4ffb-bd04-bd8effdb95be.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      },
+      "head1": {
+        "url": "character/d9f9d4fc-bfcd-450b-aa7a-e602c0e0a92a.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      },
+      "body2": {
+        "url": "character/cd91c3fc-9fc0-4875-b86d-3a84e4556188.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      },
+      "head2": {
+        "url": "character/4fe4f6e3-42d6-43e7-87dc-14f9260668af.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      },
+      "body3": {
+        "url": "character/6ba60a72-4d2f-43de-b73b-3f4e7c4e1b9b.png",
+        "offset_x": -5,
+        "offset_y": 22,
+        "my_offset_x": 0,
+        "my_offset_y": -6
+      }
+    },
+    "3133": {
+      "game_role_id": 1312,
+      "url": "character/de1c0774-13c1-4db5-8b17-4c7d11038569.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/9b7eb476-d849-4dda-9741-f60e6fed010d.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/ad369502-d5fa-4576-ab08-07ee01741311.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/230d8421-9da3-4c84-8666-f642bcbad020.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/b2b9a00d-989a-4ecf-8c54-6372f3fe61db.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/79fa31cb-5309-4f65-981e-0f6a8f4c28cd.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      }
+    },
+    "3134": {
+      "game_role_id": 1512,
+      "url": "character/2b1c41ab-7379-4dc1-8379-3ba618b5cfe3.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/cde7883b-c11a-4d72-baf4-56cba5b06052.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/84f9c4e1-7c0d-4464-8d16-794a1c07355b.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/84a38488-cd88-4fd7-b7ed-fa7e6f07e84b.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/3c5e3bab-3de5-481d-a745-610cc79b558b.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/5bcf0eb9-8da6-42af-8946-112ef8c2c12d.png",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      }
+    },
     "314": {
       "game_role_id": 1311,
       "url": "character/339e222e-6451-45cc-a383-cd6cacb401ea.png?v=1791272943701",
@@ -5717,6 +5975,135 @@
         "offset_y": 22,
         "my_offset_x": 0,
         "my_offset_y": -6
+      }
+    },
+    "3147": {
+      "game_role_id": 1312,
+      "url": "character/f27f9ab5-4d43-4903-b09c-d4727661c461.png",
+      "offset_x": -2,
+      "offset_y": 16,
+      "my_offset_x": -4,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/0e78bb3e-7cf2-4dbf-93de-bf7f0e797bb5.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/e98bca89-8f2b-4ea4-8c6e-52e3f5fef55f.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/25bb807a-fa8e-4ada-9083-94a3fbf15388.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/23870f3c-33d5-44e6-874c-b9ca0b33909a.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/d9851ac9-6d47-44e5-b529-0df1c960d0e0.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      }
+    },
+    "3153": {
+      "game_role_id": 1512,
+      "url": "character/657d03b9-5f63-44da-898b-ff67e55f43a4.png",
+      "offset_x": -2,
+      "offset_y": 16,
+      "my_offset_x": -4,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/55eb8d61-1b8a-4224-910c-ed9ee74cec09.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/7dac22be-b174-4dae-ac03-1651305b9c7e.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/d9a6cb67-b747-47be-9c59-9e80333daafc.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/d70fbb8c-a359-4136-82eb-3708b3d578d1.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/128891ca-84cf-464f-9ded-3013959f0ffc.png",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      }
+    },
+    "3195": {
+      "game_role_id": 1512,
+      "url": "character/615d9362-8b89-4e49-9cea-a772716a7a32.png",
+      "offset_x": 0,
+      "offset_y": 8,
+      "my_offset_x": -5,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/f01ce48a-80d0-4988-a499-d58828e5fccc.png",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/aa401caa-350c-4b74-9bee-b6b692f79507.png",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/10054ff5-efa5-4cd4-809e-df74aca7b40f.png",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/880ecb60-4179-4cbf-8a61-59e65352ae30.png",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/116649ce-1371-47a6-adf6-a0b6d97d48cc.png",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
       }
     },
     "32": {
@@ -5803,6 +6190,135 @@
         "offset_y": 22,
         "my_offset_x": 0,
         "my_offset_y": -6
+      }
+    },
+    "3201": {
+      "game_role_id": 1312,
+      "url": "character/955f8a1a-0ad4-4368-9988-c3001982ba7d.png",
+      "offset_x": 0,
+      "offset_y": 8,
+      "my_offset_x": -5,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/afae729c-4f86-4764-a319-1019c2bc431b.png",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/1871da3a-1922-44b4-99ad-3033268c52bc.png",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/9b7e2b5d-436d-4ec5-878b-76c5048f9e56.png",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/3a62e9db-c131-4146-b17d-40795ec909b8.png",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/a542ced1-d1d2-4675-aa3f-43a2572150b3.png?v=1795686145278",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      }
+    },
+    "3210": {
+      "game_role_id": 1312,
+      "url": "character/b5c03fb2-50de-43d4-8b57-4e8a9b73062f.png?v=1796035226408",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/51bbdb02-347f-4e72-804e-ef0efef99c04.png?v=1796035226408",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/703b8729-e3f5-4cfb-8828-518cd0d18ee5.png?v=1796035226408",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/a722c917-ea02-44a2-8aee-90f838ce2053.png?v=1796035226408",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/136769b8-15f7-429c-9d3a-7a84627292d6.png?v=1796035226408",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/b0433c4b-447c-4a2e-8a3d-dca0701a5e46.png?v=1796035226408",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      }
+    },
+    "3215": {
+      "game_role_id": 1512,
+      "url": "character/a049b58b-2f89-4095-8ad7-949a2786f269.png?v=1796035042097",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/7620573b-a531-4934-9899-e138fe9a58e1.png?v=1796035042097",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/1ab62599-a169-45dc-9310-92bcd2f2bc1f.png?v=1796035042097",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/583fbc85-3c5a-4a70-9b1d-6cceec356119.png?v=1796035042097",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/fe2dbc8b-697b-48ee-a268-3bff0d3215c1.png?v=1796035042097",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/084ee490-72e1-4ff9-8bee-59c7a5d35551.png?v=1796035042097",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
       }
     },
     "326": {
@@ -16295,6 +16811,150 @@
       "offset_y": 0,
       "my_offset_x": 0,
       "my_offset_y": 0
+    },
+    "3158": {
+      "game_role_id": 1312,
+      "url": "emote/1dcb51f7-8ebc-451e-aef0-cfa618541150.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3159": {
+      "game_role_id": 1512,
+      "url": "emote/8d969acb-be67-4ced-902d-57577fad9d5c.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3160": {
+      "game_role_id": 1512,
+      "url": "emote/ef068ee1-066a-4886-85af-7adb523b0779.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3161": {
+      "game_role_id": 1512,
+      "url": "emote/888b2949-f7e3-4c9c-a18b-6e08a6ff09e7.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3162": {
+      "game_role_id": 1312,
+      "url": "emote/e7d906af-0ffd-4075-bee9-40a967ab2c50.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3163": {
+      "game_role_id": 1312,
+      "url": "emote/7aeaa088-acdc-4532-9caf-676f074b6eb3.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3164": {
+      "game_role_id": 1512,
+      "url": "emote/f6c89cbc-7f1f-4571-9a39-a6751d877dc3.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3165": {
+      "game_role_id": 1312,
+      "url": "emote/43312c7b-a045-4d2f-a5a8-b86ecc041ca8.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3166": {
+      "game_role_id": 1312,
+      "url": "emote/861913c8-3102-4d82-a487-051f46a5b130.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3167": {
+      "game_role_id": 1512,
+      "url": "emote/2a510975-c968-4870-ad2a-b51bc429606a.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3178": {
+      "game_role_id": 1312,
+      "url": "emote/066f1ff5-7a02-46f2-a716-b9d6ae83f11c.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3179": {
+      "game_role_id": 1312,
+      "url": "emote/e4e48c0b-4696-4ff6-86c3-298f0bc11f18.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3180": {
+      "game_role_id": 1312,
+      "url": "emote/46dd6eb0-7101-4a22-8ff5-bf5631eb3e9d.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3181": {
+      "game_role_id": 1512,
+      "url": "emote/cb8ec64b-dfe7-4d43-b746-a4888d408ce3.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3182": {
+      "game_role_id": 1512,
+      "url": "emote/eaa39f92-3ad6-40b7-a865-a7da5fce50c5.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3183": {
+      "game_role_id": 1512,
+      "url": "emote/9b365de2-7777-4496-8431-70332bc426be.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3190": {
+      "game_role_id": 1312,
+      "url": "emote/69a5a00a-8925-45e8-b58c-fd3b77e7ccf7.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3191": {
+      "game_role_id": 1512,
+      "url": "emote/f74ef516-020f-4f1a-97eb-012ba5bed8a5.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
     }
   },
   "character_skin_atlas": {
@@ -18633,6 +19293,114 @@
       "height_light_id": 2922,
       "game_role_id": 0,
       "url": "character_atlas/f7eac52f-f7a1-41e6-be1c-5df841685fe0.png?v=1791626026022",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3102": {
+      "height_light_id": 3113,
+      "game_role_id": 0,
+      "url": "character_atlas/c523b501-79ed-4815-a5b2-9df3fa5ff685.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3103": {
+      "height_light_id": 3107,
+      "game_role_id": 0,
+      "url": "character_atlas/3a3017cb-21cc-479d-a410-5e3fa4b01c75.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3128": {
+      "height_light_id": 3125,
+      "game_role_id": 0,
+      "url": "character_atlas/a26c4d42-1d43-4129-9f4c-b578b60897bb.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3129": {
+      "height_light_id": 3119,
+      "game_role_id": 0,
+      "url": "character_atlas/b6e43ebb-89e3-4e83-ab86-96c286c6d59b.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3130": {
+      "height_light_id": 3133,
+      "game_role_id": 0,
+      "url": "character_atlas/9b2e8cb0-6280-479d-8cff-933f20ee0a27.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3131": {
+      "height_light_id": 3134,
+      "game_role_id": 0,
+      "url": "character_atlas/ba1ce930-329a-4dc5-9566-082f4a66cab2.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3156": {
+      "height_light_id": 3147,
+      "game_role_id": 0,
+      "url": "character_atlas/8b865e90-a6a7-4057-afcc-bc5530e00e46.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3157": {
+      "height_light_id": 3153,
+      "game_role_id": 0,
+      "url": "character_atlas/891973b8-1a64-458b-9499-e66f170c5593.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3206": {
+      "height_light_id": 3201,
+      "game_role_id": 0,
+      "url": "character_atlas/860717f6-2a7e-45e7-8032-3d2acbc0945c.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3207": {
+      "height_light_id": 3195,
+      "game_role_id": 0,
+      "url": "character_atlas/865b15a5-6020-499c-a31b-4c4299031bf9.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3220": {
+      "height_light_id": 3210,
+      "game_role_id": 0,
+      "url": "character_atlas/d9f3ebf4-e46a-4607-bce8-7b33fecf030e.png?v=1796036587551",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3221": {
+      "height_light_id": 3215,
+      "game_role_id": 0,
+      "url": "character_atlas/1c8c96c9-265a-4fa3-a99f-1cf8c6fd5fc6.png?v=1796036587551",
       "offset_x": 0,
       "offset_y": 0,
       "my_offset_x": 0,
@@ -24388,6 +25156,168 @@
       "height_light_id": 2830,
       "game_role_id": 0,
       "url": "emote_atlas/bc47723d-64ba-4dd5-b993-faeca311176b.png?v=1791278588225",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3168": {
+      "height_light_id": 3158,
+      "game_role_id": 0,
+      "url": "emote_atlas/0dd1ff32-8dec-43ec-951b-7977cb31d9a2.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3169": {
+      "height_light_id": 3159,
+      "game_role_id": 0,
+      "url": "emote_atlas/95cd3f15-36ba-4fdb-99f0-c6fe2c380ad9.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3170": {
+      "height_light_id": 3160,
+      "game_role_id": 0,
+      "url": "emote_atlas/716910f9-33f6-4654-a679-48fda8825457.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3171": {
+      "height_light_id": 3161,
+      "game_role_id": 0,
+      "url": "emote_atlas/216b83af-1f46-46c8-af98-3bea457ad994.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3172": {
+      "height_light_id": 3162,
+      "game_role_id": 0,
+      "url": "emote_atlas/a3a9fe77-61f6-4edf-a760-ac37e7f31a1b.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3173": {
+      "height_light_id": 3163,
+      "game_role_id": 0,
+      "url": "emote_atlas/631d193e-5764-48f2-8ed9-12a57ea1fa2a.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3174": {
+      "height_light_id": 3164,
+      "game_role_id": 0,
+      "url": "emote_atlas/fc94da4c-188f-44ac-94e2-a104796201bb.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3175": {
+      "height_light_id": 3165,
+      "game_role_id": 0,
+      "url": "emote_atlas/83798078-3786-4b33-9e5c-50631ed3b8a7.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3176": {
+      "height_light_id": 3166,
+      "game_role_id": 0,
+      "url": "emote_atlas/2dd2e385-ee3f-416b-a7de-5ed431cd187f.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3177": {
+      "height_light_id": 3167,
+      "game_role_id": 0,
+      "url": "emote_atlas/fc444843-6779-4412-b659-be3d2033a80b.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3184": {
+      "height_light_id": 3181,
+      "game_role_id": 0,
+      "url": "emote_atlas/026ddf0d-4227-4516-b521-fc9fc70700bd.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3185": {
+      "height_light_id": 3182,
+      "game_role_id": 0,
+      "url": "emote_atlas/a61c4cf1-ee28-4bc9-9edc-2553e80eb108.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3186": {
+      "height_light_id": 3183,
+      "game_role_id": 0,
+      "url": "emote_atlas/3d7dbdf1-6091-41c3-aca7-9b4935c60a99.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3187": {
+      "height_light_id": 3178,
+      "game_role_id": 0,
+      "url": "emote_atlas/0ae1a2d4-7ea6-4a85-a5cc-a325a6482ccf.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3188": {
+      "height_light_id": 3179,
+      "game_role_id": 0,
+      "url": "emote_atlas/5f1c4897-f245-4c4d-9a45-be0f9be52b1d.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3189": {
+      "height_light_id": 3180,
+      "game_role_id": 0,
+      "url": "emote_atlas/4dd5a40d-f252-4a61-ad59-c979aa4e6f49.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3192": {
+      "height_light_id": 3190,
+      "game_role_id": 0,
+      "url": "emote_atlas/301d566e-3df0-4f2c-9fe9-239471babb7c.png",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3193": {
+      "height_light_id": 3191,
+      "game_role_id": 0,
+      "url": "emote_atlas/f44d0e2d-9f6e-4c6d-8f2c-ad8d38cea30e.png",
       "offset_x": 0,
       "offset_y": 0,
       "my_offset_x": 0,

@@ -5,6 +5,14 @@
   "data": {
     "list": [
       {
+        "cid": "2091",
+        "title": "キャリア決済\\nキャンペーン",
+        "category": 4,
+        "displayTime": "2026-12-01",
+        "updatedAt": 1796029786,
+        "sticky": false
+      },
+      {
         "cid": "2092",
         "title": "中堅スカウト\\n12.1更新",
         "category": 1,
