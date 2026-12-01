@@ -1,15 +1,15 @@
 {
-  "version": "79.0.0",
+  "version": "80.0.0",
   "action": 1,
   "update_type": 0,
   "update_info": {
     "package": {
       "packs": [],
-      "total_size": "14201387005",
+      "total_size": "14525637728",
       "file_path": "",
-      "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/package/1/1/Android/79.0.0_R4C8v7EmosKsRK1Q/arknights-hg-2791.apk",
-      "md5": "73a3d436fb3ebf65ce5db8728e0336d2",
-      "package_size": "1934292597",
+      "url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/package/1/1/Android/80.0.0_sb09HDzirMNDNcQN/arknights-hg-2801.apk",
+      "md5": "61c8d022be013ce4ae20323c714812c3",
+      "package_size": "2000226133",
       "file_id": "1",
       "sub_channel": "1",
       "game_files_md5": "",
@@ -20,7 +20,7 @@
     "custom_info": "",
     "source_package": null
   },
-  "client_version": "2.7.91",
+  "client_version": "2.8.01",
   "state": 0,
   "preload_action": 0,
   "preload_info": {
