@@ -3002,85 +3002,6 @@
     "Title": "脚本问题处理说明",
     "StartTimestamp": 1764133324
   },
-  "6af13c6984e12843836b40d6": {
-    "Title": "【汽笛为谁而鸣】全新版本即将开启！",
-    "StartTimestamp": 1795406400,
-    "pakInfos": {},
-    "Content": [
-      {
-        "headerImage": "http://pan01-cdn-dna-ali.shyxhy.com/upload/829a4e85d218c10afdd2f2257eae38f8",
-        "language": "CN",
-        "backgroundImage": "http://pan01-cdn-dna-ali.shyxhy.com/upload/35b825bd136957117908e924fd6f0bd9",
-        "announcementContentConfiguration": [
-          {
-            "combo": [
-              {
-                "body": "<p><strong>活动时间</strong></p>\n<p>2026年11月24日 10:00 ~ 2026年12月5日 17:00（UTC+8）</p>",
-                "titleTwoStyle": 1
-              }
-            ]
-          },
-          {
-            "titleOne": "开放条件",
-            "combo": [
-              {
-                "body": "<p>完成夜航篇剧情【前往少女所说的宅邸】并开启【活动】功能</p>",
-                "titleTwoStyle": 1
-              }
-            ]
-          },
-          {
-            "titleOne": "奖励内容",
-            "combo": [
-              {
-                "body": "<p><strong>资源奖励</strong>：「皎皎之民的信物」「委托密函线索」「铜币」「纯白沙漏」「深红凝珠」</p>",
-                "titleTwoStyle": 1
-              }
-            ]
-          },
-          {
-            "titleOne": "活动说明",
-            "combo": [
-              {
-                "body": "<ul>\n<li>活动开启期间，狩月人累计登录5天即可解锁全部奖励。</li>\n<li>每日登录游戏，即可在活动界面领取当日奖励内容。</li>\n<li>当日已解锁但未领取的奖励将在活动页面保留，可在活动期间的任何时间领取。</li>\n<li>活动奖励全部领取完毕后，活动页面将在次日5:00关闭。</li>\n</ul>",
-                "titleTwoStyle": 1
-              }
-            ]
-          }
-        ],
-        "title": "【汽笛为谁而鸣】全新版本即将开启！"
-      }
-    ],
-    "ClientOnly": {
-      "UIStyle": "1",
-      "noticeType": "1,2",
-      "pageContents": [
-        {
-          "language": "CN",
-          "htmlCode": "<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-16le\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no\">\n<link rel=\"icon\" href=\"https://cdnstatic.yingxiong.com/dna_hd/favicon.ico\">\n<link rel=\"stylesheet\" href=\"https://pan01-cdn-dna-ali.shyxhy.com/OperationGameNotice/Resource/Script/announcement-cn.css?t=1794194537710\" /><style>html,body{height:100%;margin:0}body{overflow:hidden}@font-face{font-family:'GameFont';src:url('Fonts/TextMapContent.otf') format('opentype');}</style>\n</head>\n<body style=\"margin:0;overflow:hidden\" oncontextmenu=\"return false;\">\n<div class=\"page-layout\"><div class=\"main\"><div class=\"scale-wrapper-btns\"><div class=\"scroll-btns\"><div class=\"scroll-row\"><span class=\"ctrl-icon\" data-controller-icon aria-hidden=\"true\"><img src=\"\" alt=\"\"></span><button type=\"button\" class=\"scroll-btn scroll-up\" disabled aria-label=\"向上滚动\"><span class=\"scroll-arrow scroll-arrow_up\"></span></button></div><div class=\"scroll-row\"><span class=\"ctrl-icon\" data-controller-icon aria-hidden=\"true\"><img src=\"\" alt=\"\"></span><button type=\"button\" class=\"scroll-btn scroll-down\" aria-label=\"向下滚动\"><span class=\"scroll-arrow scroll-arrow_down\"></span></button></div></div></div><div class=\"scale-wrapper\"><div class=\"canvas fade-in\" style=\"opacity:0\">\n<div class=\"bg\"></div>\n<img class=\"header-img\" src=\"http://pan01-cdn-dna-ali.shyxhy.com/upload/829a4e85d218c10afdd2f2257eae38f8\" alt=\"\">\n<div class=\"main-content\">\n<div class=\"content-body\"><p><strong>活动时间</strong></p>\n<p>2026年11月24日 10:00 ~ 2026年12月5日 17:00（UTC+8）</p></div>\n<div id=\"section1\" class=\"title-grp title-grp_open\"><div class=\"title\"><div class=\"title-bg\"></div><span class=\"title-text\">开放条件</span><img class=\"title-arrow\" src=\"https://pan01-cdn-dna-ali.shyxhy.com/OperationGameNotice/Resource/Image/arrow.png\" alt=\"\" /></div>\n<div class=\"title-con\">\n<div class=\"content-body\"><p>完成夜航篇剧情【前往少女所说的宅邸】并开启【活动】功能</p></div>\n</div>\n</div>\n<div id=\"section2\" class=\"title-grp title-grp_open\"><div class=\"title\"><div class=\"title-bg\"></div><span class=\"title-text\">奖励内容</span><img class=\"title-arrow\" src=\"https://pan01-cdn-dna-ali.shyxhy.com/OperationGameNotice/Resource/Image/arrow.png\" alt=\"\" /></div>\n<div class=\"title-con\">\n<div class=\"content-body\"><p><strong>资源奖励</strong>：「皎皎之民的信物」「委托密函线索」「铜币」「纯白沙漏」「深红凝珠」</p></div>\n</div>\n</div>\n<div id=\"section3\" class=\"title-grp title-grp_open\"><div class=\"title\"><div class=\"title-bg\"></div><span class=\"title-text\">活动说明</span><img class=\"title-arrow\" src=\"https://pan01-cdn-dna-ali.shyxhy.com/OperationGameNotice/Resource/Image/arrow.png\" alt=\"\" /></div>\n<div class=\"title-con\">\n<div class=\"content-body\"><ul>\n<li>活动开启期间，狩月人累计登录5天即可解锁全部奖励。</li>\n<li>每日登录游戏，即可在活动界面领取当日奖励内容。</li>\n<li>当日已解锁但未领取的奖励将在活动页面保留，可在活动期间的任何时间领取。</li>\n<li>活动奖励全部领取完毕后，活动页面将在次日5:00关闭。</li>\n</ul></div>\n</div>\n</div>\n</div>\n<img class=\"bg-img\" src=\"http://pan01-cdn-dna-ali.shyxhy.com/upload/35b825bd136957117908e924fd6f0bd9\" alt=\"\">\n<img class=\"logo\" src=\"https://pan01-cdn-dna-ali.shyxhy.com/OperationGameNotice/Resource/Image/pan_logo.png\" alt=\"\">\n</div></div></div><div class=\"sidebar\"><div class=\"scale-wrapper-sidebar\"><div class=\"close-btn\" role=\"button\" ></div><div class=\"ind-wrap\"><span class=\"ind-ctrl ind-ctrl_up\" data-indicator-ctrl aria-hidden=\"true\"><img src=\"\" alt=\"\"></span><span class=\"ind-ctrl ind-ctrl_down\" data-indicator-ctrl aria-hidden=\"true\"><img src=\"\" alt=\"\"></span><div class=\"indicators\"><div class=\"ind-row\" data-section-id=\"section1\"><span class=\"indicator\"></span></div><div class=\"ind-row\" data-section-id=\"section2\"><span class=\"indicator\"></span></div><div class=\"ind-row\" data-section-id=\"section3\"><span class=\"indicator\"></span></div></div><div class=\"expand\"><div class=\"expand-list\"><a href=\"#section1\" class=\"expand-item\" data-section-id=\"section1\">开放条件</a><a href=\"#section2\" class=\"expand-item\" data-section-id=\"section2\">奖励内容</a><a href=\"#section3\" class=\"expand-item\" data-section-id=\"section3\">活动说明</a></div></div></div></div></div></div>\n<script src=\"https://pan01-cdn-dna-ali.shyxhy.com/OperationGameNotice/Resource/Script/announcement.min.js?t=1794194537710\"></script>\n</body>\n</html>",
-          "subTitleInfos": [
-            {
-              "Name": "开放条件",
-              "Id": "section1"
-            },
-            {
-              "Name": "奖励内容",
-              "Id": "section2"
-            },
-            {
-              "Name": "活动说明",
-              "Id": "section3"
-            }
-          ]
-        }
-      ],
-      "TypeTag": "1",
-      "notice_sort": 3300
-    },
-    "EndTimestamp": 1796461199,
-    "Channels": {},
-    "UniqueId": "6af13c6984e12843836b40d6"
-  },
   "6af13aca84e12843836b40ce": {
     "Title": "【糖果梦工厂】莉兹贝尔&松露与榛子全新形象登场！",
     "StartTimestamp": 1794196800,
@@ -3165,7 +3086,7 @@
     "Channels": {},
     "UniqueId": "6af13aca84e12843836b40ce"
   },
-  "Version": 1058,
+  "Version": 1059,
   "6b0e18e0f5dcc1659040b33c": {
     "Content": [
       {
