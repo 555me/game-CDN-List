@@ -24,14 +24,9 @@
       "functionSwitch": 1,
       "contents": [
         {
-          "content": "【3.8版本】[角色/武器活动唤取・第一期]",
-          "jumpUrl": "https://www.kurobbs.com/mc/post/1569670815588646912",
-          "time": "11-11"
-        },
-        {
-          "content": "[盛放于昨日梦土的花朵]角色活动唤取",
-          "jumpUrl": "https://www.kurobbs.com/mc/post/1569669427244662784",
-          "time": "11-11"
+          "content": "【3.8版本】[角色/武器活动唤取・第二期]",
+          "jumpUrl": "https://www.kurobbs.com/mc/post/1575886154357231616",
+          "time": "12-02"
         }
       ]
     },
@@ -41,36 +36,30 @@
       "functionSwitch": 1,
       "contents": [
         {
-          "content": "档案公开 | 绮梦织香——莉莉",
-          "jumpUrl": "https://www.kurobbs.com/mc/post/1568363383407169536",
-          "time": "11-08"
+          "content": "档案回顾 | 宴江山——穗穗",
+          "jumpUrl": "https://www.kurobbs.com/mc/post/1574393529410326528",
+          "time": "12-01"
         },
         {
-          "content": "《寰宇人类注疏：群星交错》共鸣者展示 | 莉莉",
-          "jumpUrl": "https://www.kurobbs.com/mc/post/1568669178722791424",
-          "time": "11-07"
+          "content": "档案回顾 | 苍翎响远音——秧秧·玄翎",
+          "jumpUrl": "https://www.kurobbs.com/mc/post/1574392301280690176",
+          "time": "11-30"
         }
       ]
     }
   },
   "slideshow": [
     {
+      "url": "https://prod-alicdn-community.kurobbs.com/window/63cd225746ad472d8706e676eb1f744720261130.jpeg",
+      "jumpUrl": "https://www.kurobbs.com/mc/post/1575886154357231616",
+      "md5": "1450647d4de22f82879e4b589d4f6fcc",
+      "carouselNotes": "下半活动长图"
+    },
+    {
       "url": "https://pcdownload-huoshan.aki-game.com/launcher/game/10003/G152/official/assets/news/20261119/fabc6f91e64a44d2bd9cd89493f8ed52.jpg",
       "jumpUrl": "https://newfederation.kurogames-global.com/?source=official",
       "md5": "b7f553354f5a2fbff32b109e3c841fc7",
       "carouselNotes": "4.0官网预约H5"
-    },
-    {
-      "url": "https://prod-alicdn-community.kurobbs.com/window/762e827260634d3d81eccd6281ef97c820261107.jpg",
-      "jumpUrl": "https://www.bilibili.com/video/BV1xK4x6EETN",
-      "md5": "4f8d89109c23cdff6e05d26213e53467",
-      "carouselNotes": "莉莉战斗演示"
-    },
-    {
-      "url": "https://prod-alicdn-community.kurobbs.com/window/9a39fc7b55de4321969bb8d268cf636920261109.jpg",
-      "jumpUrl": "https://www.bilibili.com/video/BV1VmW46bEfC",
-      "md5": "3b7c8b78da8f13496a74129c1f505079",
-      "carouselNotes": "莉莉pv"
     },
     {
       "url": "https://prod-alicdn-community.kurobbs.com/window/3738479612954ceca0c822068371abaa20261106.jpg",
