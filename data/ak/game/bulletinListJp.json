@@ -5,11 +5,11 @@
   "data": {
     "list": [
       {
-        "cid": "7629",
+        "cid": "9248",
         "title": "常設スカウト\\n12.4更新",
         "category": 1,
-        "displayTime": "2026-12-03",
-        "updatedAt": 1796188517,
+        "displayTime": "2026-12-04",
+        "updatedAt": 1796188642,
         "sticky": false
       },
       {
@@ -42,14 +42,6 @@
         "category": 1,
         "displayTime": "2026-11-27",
         "updatedAt": 1795673920,
-        "sticky": false
-      },
-      {
-        "cid": "9249",
-        "title": "常設スカウト\\n11.20更新",
-        "category": 1,
-        "displayTime": "2026-11-20",
-        "updatedAt": 1795010942,
         "sticky": false
       },
       {
