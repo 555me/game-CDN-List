@@ -89,6 +89,15 @@
       "patchVersion": 1810240,
       "bOptional": false,
       "bRestart": true
+    },
+    "1810241": {
+      "major": 1,
+      "minor": 8,
+      "revamp": 241,
+      "patchKey": 1,
+      "patchVersion": 1810241,
+      "bOptional": false,
+      "bRestart": true
     }
   },
   "metadata": {
