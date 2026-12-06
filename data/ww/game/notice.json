@@ -472,6 +472,32 @@
       "category": 4
     },
     {
+      "id": "50917",
+      "redDotVersion": 0,
+      "startTimeMs": 1796526000000,
+      "endTimeMs": 1797883199000,
+      "operateTimeMs": 1796006853000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "channel": [],
+      "whiteList": [],
+      "red": 1,
+      "permanent": 0,
+      "timeWatermark": 0,
+      "content": "<div data-zone-id=\"0\" data-line-index=\"0\" data-line=\"true\"><span style=\"color: rgb(196, 158, 85);\"><strong>✦活动时间✦</strong></span></div>\n<div data-zone-id=\"0\" data-line-index=\"1\" data-line=\"true\">\n<div>\n<div data-zone-id=\"0\" data-line-index=\"0\" data-line=\"true\">2026年12月7日04:00 ~ 2026年12月21日03:59（服务器时间）</div>\n</div>\n</div>\n<div data-zone-id=\"0\" data-line-index=\"2\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"3\" data-line=\"true\"><span style=\"color: rgb(196, 158, 85);\"><strong>✦奖励内容✦</strong></span></div>\n<div data-zone-id=\"0\" data-line-index=\"4\" data-line=\"true\">\n<table style=\"border-collapse: collapse; border-style: solid; width: 79.7804%;\" border=\"1\"><colgroup><col style=\"width: 52.3254%;\" width=\"296\"><col style=\"width: 47.6365%;\" width=\"197\"></colgroup>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">签到天数</td>\n<td style=\"text-align: center;\">签到奖励</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">第1天</td>\n<td style=\"text-align: center;\">星声*100</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">第2天</td>\n<td style=\"text-align: center;\">特级密音筒*10</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">第3天</td>\n<td style=\"text-align: center;\">星声*100</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">第4天</td>\n<td style=\"text-align: center;\">调频仪*5</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">第5天</td>\n<td style=\"text-align: center;\">星声*100</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">第6天</td>\n<td style=\"text-align: center;\">贝币*200000</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">第7天</td>\n<td style=\"text-align: center;\">特级调谐器*100</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div data-zone-id=\"0\" data-line-index=\"6\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"7\" data-line=\"true\"><span style=\"color: rgb(196, 158, 85);\"><strong>✦开放条件✦</strong></span></div>\n<div data-zone-id=\"0\" data-line-index=\"8\" data-line=\"true\">联觉等级达到8级。</div>\n<div data-zone-id=\"0\" data-line-index=\"9\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"10\" data-line=\"true\"><span style=\"color: rgb(196, 158, 85);\"><strong>✦活动说明✦</strong></span></div>\n<div data-zone-id=\"0\" data-line-index=\"11\" data-line=\"true\">- 活动开启期间，每日登录游戏，即可前往活动界面领取对应天数的签到奖励。</div>\n<div data-zone-id=\"0\" data-line-index=\"12\" data-line=\"true\">- 活动结束后，若存在可领取但未领取的奖励时，在活动结束后30天内登录游戏，此部分奖励将通过邮件进行补发。</div>\n<div data-zone-id=\"0\" data-line-index=\"12\" data-line=\"true\">&nbsp;</div>",
+      "tabTitle": "[风之所向]限时签到活动",
+      "tabBanner": "https://aki-gm-resources-back.aki-game.com/notice/image/OYXtyYlJoyrMQijl.jpg",
+      "foldBanner": null,
+      "tag": 3,
+      "category": 2
+    },
+    {
       "id": "50490",
       "redDotVersion": 0,
       "startTimeMs": 1766606400000,
@@ -1026,7 +1052,7 @@
         },
         {
           "relatedNoticeId": 50917,
-          "relatedNoticeStatus": 2,
+          "relatedNoticeStatus": 1,
           "x1": "66.8801",
           "y1": "77.3001",
           "x2": "95.6084",
