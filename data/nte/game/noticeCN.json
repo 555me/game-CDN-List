@@ -101,31 +101,6 @@
       ]
     },
     {
-      "Id": 2611301,
-      "NoticeIndex": 4,
-      "NoticeType": 0,
-      "NoticeTitle": "「淘方斯记」限时活动",
-      "NoticeSignature": "",
-      "IsHot": false,
-      "DisplayBeginTime": "",
-      "DisplayEndedTime": "",
-      "NoticeContent": [
-        {
-          "Type": "Image",
-          "Content": {
-            "DisplayText": "",
-            "ImgUrl": "https://serverlist2-yh.wmupd.com/notice_test5/pic/11.30taofangsi.jpg"
-          }
-        },
-        {
-          "Type": "Text",
-          "Content": {
-            "DisplayText": "\n<bold>●活动时间</>\n11月30日05:00-12月7日04:59\n\n<bold>●活动说明</>\n活动期间，参与「都市闲趣」并消耗都市活力，即可享受方斯产出翻倍福利，方斯翻倍上限为<red>700</>都市活力。"
-          }
-        }
-      ]
-    },
-    {
       "Id": 261124,
       "NoticeIndex": 5,
       "NoticeType": 0,
@@ -561,10 +536,10 @@
       ]
     },
     {
-      "Id": 9853,
+      "Id": 9851,
       "NoticeIndex": 13,
       "NoticeType": 1,
-      "NoticeTitle": "11月30日违规账号处罚公示",
+      "NoticeTitle": "12月7日违规账号处罚公示",
       "NoticeSignature": "《异环》项目组",
       "IsHot": false,
       "DisplayBeginTime": "",
@@ -587,7 +562,7 @@
           "Type": "HyperlinkButton",
           "Content": {
             "DisplayText": "【点击查看本次违规账号】",
-            "Hyperlink": "https://webstatic.tajiduo.com/bbs/20261130.html"
+            "Hyperlink": "https://webstatic.tajiduo.com/bbs/20261207.html"
           }
         },
         {
