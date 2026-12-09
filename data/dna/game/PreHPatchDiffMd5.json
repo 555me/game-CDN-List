@@ -1,13 +1,13 @@
 {
   "hdiff_file": {
-    "name": "full_18001.hdiff",
-    "md5": "f9a7a0e01b4068313be2a2cb80bb7b2e",
-    "size": 27667756912
+    "name": "full_18002.hdiff",
+    "md5": "c2bc772b7629e8ac79c33a21228569fe",
+    "size": 27667436523
   },
-  "new_size": 30244685977,
+  "new_size": 30244698161,
   "metadata": {
     "name": "PreHPatchDiffMd5",
     "category": "dna/game",
-    "source_url": "https://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/1.8/18001/full_18001/HPatchDiffMd5.json"
+    "source_url": "https://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/1.8/18002/full_18002/HPatchDiffMd5.json"
   }
 }
