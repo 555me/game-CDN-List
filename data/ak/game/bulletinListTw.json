@@ -5,6 +5,14 @@
   "data": {
     "list": [
       {
+        "cid": "0546",
+        "title": "泡影蒼霆\\n限時活動開啟",
+        "category": 1,
+        "displayTime": "2026-12-09",
+        "updatedAt": 1796806176,
+        "sticky": false
+      },
+      {
         "cid": "2027",
         "title": "陣地足球錦標\\n活動即將開啟",
         "category": 1,
@@ -102,8 +110,10 @@
       }
     ],
     "popup": {
-      "popupList": [],
-      "defaultPopup": null
+      "popupList": [
+        "0546"
+      ],
+      "defaultPopup": "0546"
     }
   },
   "metadata": {
