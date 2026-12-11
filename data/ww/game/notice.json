@@ -1,6 +1,35 @@
 {
   "game": [
     {
+      "id": "50952",
+      "redDotVersion": 0,
+      "startTimeMs": 1796985000000,
+      "endTimeMs": 1796994000000,
+      "operateTimeMs": 1796976364000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channel": [],
+      "whiteList": [],
+      "red": 1,
+      "permanent": 0,
+      "timeWatermark": 0,
+      "content": "<div>\n<div data-zone-id=\"0\" data-line-index=\"0\" data-line=\"true\">《鸣潮：永明的烬焰》年度篇章即将启幕，我们将抵达新联邦布法罗山脉开启冒险。还有全新共鸣者「安娜」、「露希尔」，全新载具「隧铠」等丰富版本内容待你解锁。今晚19:00，观看前瞻通讯可获取更多4.0版本最新情报！</div>\n<div data-zone-id=\"0\" data-line-index=\"0\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"1\" data-line=\"true\">官方直播间：<a href=\"browser:https://live.bilibili.com/27354807\" target=\"_blank\" rel=\"noopener\" data-token=\"0\" data-lang=\"0\">https://live.bilibili.com/27354807</a></div>\n<div data-zone-id=\"0\" data-line-index=\"1\" data-line=\"true\">&nbsp;</div>\n</div>",
+      "tabTitle": "《鸣潮》4.0版本前瞻通讯\n今晚19:00正式播出",
+      "tabBanner": "https://aki-gm-resources-back.aki-game.com/notice/image/anXtgTEotaXnnrda.jpg",
+      "foldBanner": null,
+      "tag": 1,
+      "category": 1
+    },
+    {
       "id": "50944",
       "redDotVersion": 0,
       "startTimeMs": 1794445200000,
