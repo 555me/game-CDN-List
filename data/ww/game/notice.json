@@ -431,6 +431,47 @@
   ],
   "activity": [
     {
+      "id": "50951",
+      "redDotVersion": 0,
+      "startTimeMs": 1796983200000,
+      "endTimeMs": 1798192800000,
+      "operateTimeMs": 1796976364000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channel": [
+        "56",
+        "18",
+        "161",
+        "19",
+        "57",
+        "215",
+        "216",
+        "301",
+        "167",
+        "56",
+        "30"
+      ],
+      "whiteList": [],
+      "red": 1,
+      "permanent": 0,
+      "timeWatermark": 0,
+      "content": "<div data-page-id=\"IpLedLkqpomngkxDjascEiIinUc\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\">\n<div class=\"ace-line ace-line old-record-id-JLzPdBpyoooGvsxybo3cmlGandd\">上课时间到，请大家有序坐好~</div>\n<div class=\"ace-line ace-line old-record-id-P7E0drf4yopKuhx9Hmocgfevn2g\">2026年12月11日18:00，鸣潮WUWA坐坐系列盲盒摆件第一弹预售开启！</div>\n<div class=\"ace-line ace-line old-record-id-ZhgldFztKol43Ox2iWYcxVwGnEy\">快捷前往：<a href=\"browser:https://detail.tmall.com/item.htm?id=1106705509704\" target=\"_blank\" rel=\"noopener\" data-token=\"0\" data-lang=\"0\">https://detail.tmall.com/item.htm?id=1106705509704</a></div>\n<div class=\"ace-line ace-line old-record-id-ZhgldFztKol43Ox2iWYcxVwGnEy\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-ZhgldFztKol43Ox2iWYcxVwGnEy\">\n<div data-page-id=\"IpLedLkqpomngkxDjascEiIinUc\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\">\n<div class=\"ace-line ace-line old-record-id-doxcnxRp8YAukOLCvbYu6DDpwWb\"><strong><span style=\"color: rgb(196, 158, 85);\">✦预售情报✦</span></strong></div>\n<div class=\"ace-line ace-line old-record-id-ERWWdZdcuojKNixvidec00Aen6b\">产品名称：WUWA坐坐系列盲盒摆件</div>\n<div class=\"ace-line ace-line old-record-id-Nj1rdWjjxoy9o0xqisqcSRfin3g\">产品款式：7款常规款+1款隐藏款</div>\n<div class=\"ace-line ace-line old-record-id-DyzmdJNR4ojfNox5BbkciG6tn6f\">产品材质：PVC</div>\n<div class=\"ace-line ace-line old-record-id-T4cBdcT9FotzHZxjC1Bc8yAWnQp\">产品尺寸：高约5.5CM（不含头饰）</div>\n<div class=\"ace-line ace-line old-record-id-S2UEdtu9BoKBJ5xhTdDcqw4Vncg\">产品规格：单盒1个装，端盒7个装。</div>\n<div class=\"ace-line ace-line old-record-id-HDCadHfXgoXO6bxAbnlcTj4CnCf\">*详细概率公示可查看图片了解。</div>\n<div class=\"ace-line ace-line old-record-id-HcZbdMondomAu4xDVkZcJEkqnZc\">*线上抽盒机同步开启，欢迎前往天猫官方店铺查看。</div>\n<div class=\"ace-line ace-line old-record-id-doxcnfhmff0xRWvmBbFyu0JS4Gc\">*图片仅供参考，产品监修中，请以实物为准。</div>\n</div>\n</div>\n<div class=\"ace-line ace-line old-record-id-ZhgldFztKol43Ox2iWYcxVwGnEy\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-ZhgldFztKol43Ox2iWYcxVwGnEy\"><img src=\"https://aki-gm-resources-back.aki-game.com/notice/image/cHkTccAAIBXTaqSz.jpg\" alt=\"\" width=\"1033\" height=\"6664\"><img src=\"https://aki-gm-resources-back.aki-game.com/notice/image/KZXnBOKfKRwaxpKW.jpg\" alt=\"\" width=\"1033\" height=\"12249\"><img src=\"https://aki-gm-resources-back.aki-game.com/notice/image/sgjDGQTTjVqmMKkt.jpg\" alt=\"\" width=\"1033\" height=\"3968\"></div>\n</div>",
+      "tabTitle": "鸣潮丨WUWA坐坐系列盲盒摆件预售现已开启",
+      "tabBanner": "https://aki-gm-resources-back.aki-game.com/notice/image/TvNlrRhBejANMJzm.jpg",
+      "foldBanner": null,
+      "tag": 11,
+      "category": 4
+    },
+    {
       "id": "50949",
       "redDotVersion": 0,
       "startTimeMs": 1796184000000,
