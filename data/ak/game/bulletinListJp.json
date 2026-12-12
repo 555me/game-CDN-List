@@ -5,6 +5,14 @@
   "data": {
     "list": [
       {
+        "cid": "8382",
+        "title": "メンテナンスの\\nお知らせ",
+        "category": 2,
+        "displayTime": "2026-12-12",
+        "updatedAt": 1796983884,
+        "sticky": false
+      },
+      {
         "cid": "1156",
         "title": "マイ\\nリトルポニー",
         "category": 1,
