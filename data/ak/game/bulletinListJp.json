@@ -5,11 +5,11 @@
   "data": {
     "list": [
       {
-        "cid": "0519",
+        "cid": "7628",
         "title": "中堅スカウト\\n12.15更新",
         "category": 1,
-        "displayTime": "2026-12-14",
-        "updatedAt": 1796986155,
+        "displayTime": "2026-12-15",
+        "updatedAt": 1796986480,
         "sticky": false
       },
       {
@@ -66,14 +66,6 @@
         "category": 4,
         "displayTime": "2026-12-01",
         "updatedAt": 1796029786,
-        "sticky": false
-      },
-      {
-        "cid": "2092",
-        "title": "中堅スカウト\\n12.1更新",
-        "category": 1,
-        "displayTime": "2026-12-01",
-        "updatedAt": 1795778221,
         "sticky": false
       },
       {
