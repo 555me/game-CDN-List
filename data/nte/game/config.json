@@ -4,11 +4,20 @@
   "UpdateResVersion": "0.0",
   "Section": "1.5",
   "UpdateBranchName": "publish_Updata",
+  "PreReleaseBranch": "PC_160_FHD",
+  "PreReleaseTestVersion": "1.6.2",
+  "PreReleaseTestStatus": "start",
   "ResSize": "84820370047",
   "Hash": "cce879",
   "BaseVerson": {
     "@appVersion": "0.0",
     "Res": [
+      {
+        "@section": "1.5",
+        "@version": "1.5.14",
+        "@Tag": "baseTag",
+        "@ResSize": "84820370047"
+      },
       {
         "@section": "0.104",
         "@version": "0.104.12",
@@ -32,12 +41,6 @@
         "@version": "0.101.13",
         "@Tag": "pakchunk101",
         "@ResSize": "1989634531"
-      },
-      {
-        "@section": "1.5",
-        "@version": "1.5.14",
-        "@Tag": "baseTag",
-        "@ResSize": "84820370047"
       }
     ]
   },
