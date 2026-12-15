@@ -5,8 +5,8 @@
   "Section": "1.5",
   "UpdateBranchName": "publish_Updata",
   "PreReleaseBranch": "PC_160_FHD",
-  "PreReleaseTestVersion": "1.6.2",
-  "PreReleaseTestStatus": "start",
+  "PreReleaseVersion": "1.6.2",
+  "PreReleaseStatus": "start",
   "ResSize": "84820370047",
   "Hash": "cce879",
   "BaseVerson": {
