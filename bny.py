@@ -55,6 +55,8 @@ class CDNFetcher:
         to_ref = config.get("url", "")
         source_data, ref_url = self.ref_fix(to_ref)
         config["url"] = ref_url or "unknow"
+        local_file = os.path.join("data", config["cat"], f"{config['name']}.json")
+        time = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
         try:
             time = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
             version = source_data.get("version")
@@ -76,7 +78,23 @@ class CDNFetcher:
             config["url"] = final_url 
             
             print(f"[{time}]✅ Extracted: game_v={game_version}, v={version}, rand_str={rand_str}")
-            return self.session.get(final_url, timeout=10)
+            res = self.session.get(final_url, timeout=10)
+            if res.status_code != 200:
+                return None
+            vers = res.json().get("res_version")
+            if os.path.exists(local_file):
+                with open(local_file, 'r', encoding='utf-8') as f:
+                    try:
+                        local_data = json.load(f)
+                        oldver = local_data.get("res_version")
+                        
+                        if vers == oldver:
+                            print(f"[{time}]✅ {config['name']} version {vers} is unchanged. Skipping update.")
+                            return None
+                    except Exception as e:
+                        print(f"读取本地文件失败，准备覆盖更新: {e}")
+            print("🚀[{time}]{config["name"]} has new version, updating.")
+            return res
 
         except Exception as e:
             print(f"⚠️ Endfield update handler error details: {type(e).__name__} - {e}")
