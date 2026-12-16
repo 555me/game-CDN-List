@@ -6,7 +6,8 @@
   "UpdateBranchName": "publish_Updata",
   "PreReleaseBranch": "PC_160_FHD",
   "PreReleaseVersion": "1.6.3",
-  "PreReleaseStatus": "start",
+  "PreReleaseStatus": "end",
+  "ResConfig": "eyJhcHBWZXJzaW9uIjoiMC4wIiwibWluVmVyc2lvbiI6IjAuMCIsImdhbWVSZXNVcmwiOlsiaHR0cHM6Ly95aGNkbjEud211cGQuY29tL2NsaWVudFJlcyIsImh0dHBzOi8veWhjZG4yLndtdXBkLmNvbS9jbGllbnRSZXMiXSwiZ2FtZUdldFNlcnZlckxpc3RVcmwiOlsiaHR0cHM6Ly95aGNkbjEud211cGQuY29tL2NsaWVudFJlcy9DQ0IxLVNlcnZlckxpc3Qvc2VydmVybGlzdF9oaHRlc3QuanNvbiIsImh0dHBzOi8veWhjZG4yLndtdXBkLmNvbS9jbGllbnRSZXMvQ0NCMS1TZXJ2ZXJMaXN0L3NlcnZlcmxpc3RfaGh0ZXN0Lmpzb24iXSwiYnJhbmNoTmFtZSI6IlBDXzE2MF9GSEQiLCJ1cGRhdGVCcmFuY2hOYW1lIjoicHVibGlzaF9VcGRhdGEiLCJhcHBJZCI6IjEyODkiLCJnYW1lVXBkYXRlQXNzZXRVcmwiOlsiaHR0cHM6Ly95aGNkbjEud211cGQuY29tL2NsaWVudFJlcyIsImh0dHBzOi8veWhjZG4yLndtdXBkLmNvbS9jbGllbnRSZXMiXX0=",
   "ResSize": "84820370047",
   "Hash": "cce879",
   "BaseVerson": {
@@ -61,6 +62,9 @@
       "d": [
         {
           "@name": "cc62a32400090313b8eb85691b97459b_00059a3c7a00"
+        },
+        {
+          "@name": "824e61c83ed90fafc2b42ce08a86d0ea_cc28aacac0b3"
         },
         {
           "@name": "16c6e7eba48409e8193ea7aab665b50d_fc34976610eb"
