@@ -93,7 +93,7 @@ class CDNFetcher:
                             return None
                     except Exception as e:
                         print(f"读取本地文件失败，准备覆盖更新: {e}")
-            print("🚀[{time}]{config["name"]} has new version, updating.")
+            print("🚀[{time}] {config['name']} has new version, updating.")
             return res
 
         except Exception as e:
