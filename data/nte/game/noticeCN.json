@@ -301,33 +301,8 @@
       ]
     },
     {
-      "Id": 1217,
-      "NoticeIndex": 1,
-      "NoticeType": 1,
-      "NoticeTitle": "延迟开服公告",
-      "NoticeSignature": "《异环》项目组",
-      "IsHot": false,
-      "DisplayBeginTime": "",
-      "DisplayEndedTime": "",
-      "NoticeContent": [
-        {
-          "Type": "Image",
-          "Content": {
-            "DisplayText": "",
-            "ImgUrl": "https://serverlist2-yh.wmupd.com/notice_test5/pic/guanfang.jpg"
-          }
-        },
-        {
-          "Type": "Text",
-          "Content": {
-            "DisplayText": "\n亲爱的鉴定师：\n\n《异环》原定于今日6:00-11:00进行的版本更新维护将延长，开服时间相应延迟，具体开服时间请留意后续官方公告。维护每延迟1小时将追加环石*100。\n\n● 补偿领取条件：2026年12月17日06:00前已创建角色的鉴定师\n● 发放时间：维护完成后通过游戏内邮件发放，请鉴定师注意及时领取\n\n由此给大家带来的不便，我们深表歉意。感谢各位鉴定师的理解与支持！"
-          }
-        }
-      ]
-    },
-    {
       "Id": 12171,
-      "NoticeIndex": 2,
+      "NoticeIndex": 1,
       "NoticeType": 1,
       "NoticeTitle": "全新盲盒「露营环游记」",
       "NoticeSignature": "",
@@ -383,8 +358,46 @@
       ]
     },
     {
-      "Id": 12161,
-      "NoticeIndex": 5,
+      "Id": 12174,
+      "NoticeIndex": 4,
+      "NoticeType": 1,
+      "NoticeTitle": "1.6版本创作激励计划进行中！",
+      "NoticeSignature": "",
+      "IsHot": false,
+      "DisplayBeginTime": "",
+      "DisplayEndedTime": "",
+      "NoticeContent": [
+        {
+          "Type": "Image",
+          "Content": {
+            "DisplayText": "",
+            "ImgUrl": "https://serverlist2-yh.wmupd.com/notice_test5/pic/1.6jili.png"
+          }
+        },
+        {
+          "Type": "Text",
+          "Content": {
+            "DisplayText": "\n亲爱的鉴定师：\n《异环》1.6版本创作激励计划现已开启！在bilibili、抖音参与平台创作征集与打卡活动，即有机会获得现金、平台激励与游戏道具等丰富奖励！\n\n<bold>●bilibili · UP主激励计划</>\n活动期间，使用#异环1.6版本创作激励# 话题或其他活动限定子话题投稿，或在【异环】分区开播，完成活动任务且达成领奖条件即可参与里程碑及评选活动，赢取奖金、环石等丰厚奖励！【创作团】招募同步进行中，报名参团即有机会获取专属扶持与奖金激励！"
+          }
+        },
+        {
+          "Type": "HyperlinkButton",
+          "Content": {
+            "DisplayText": "点击前往参与活动＞＞＞",
+            "Hyperlink": "https://www.bilibili.com/blackboard/era/I1mm9DpOhtCfa3RM.html"
+          }
+        },
+        {
+          "Type": "Text",
+          "Content": {
+            "DisplayText": "\n<bold>●抖音 · 创作激励计划</>\n前往【官方抖音-专区-精选活动】即可参与创作激励计划，具体参与方式详见页面说明。活动期间，挂载官方游戏手柄组件投稿，即有机会赢取现金奖励；带指定话题参与【角色征集】并达到活动要求的，还可额外获得现金奖励。"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 12166,
+      "NoticeIndex": 6,
       "NoticeType": 1,
       "NoticeTitle": "1.6版本「绯愿的终幕曲」更新公告",
       "NoticeSignature": "《异环》项目组",
