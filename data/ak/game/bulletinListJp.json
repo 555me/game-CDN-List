@@ -5,19 +5,19 @@
   "data": {
     "list": [
       {
+        "cid": "2090",
+        "title": "常設スカウト\\n12.18更新",
+        "category": 1,
+        "displayTime": "2026-12-18",
+        "updatedAt": 1796986768,
+        "sticky": false
+      },
+      {
         "cid": "4966",
         "title": "堕落者の\\n黒流樹海",
         "category": 4,
         "displayTime": "2026-12-17",
         "updatedAt": 1797493537,
-        "sticky": false
-      },
-      {
-        "cid": "5703",
-        "title": "常設スカウト\\n12.18更新",
-        "category": 1,
-        "displayTime": "2026-12-17",
-        "updatedAt": 1796986784,
         "sticky": false
       },
       {
@@ -45,14 +45,6 @@
         "sticky": false
       },
       {
-        "cid": "8382",
-        "title": "メンテナンスの\\nお知らせ",
-        "category": 2,
-        "displayTime": "2026-12-12",
-        "updatedAt": 1796983884,
-        "sticky": false
-      },
-      {
         "cid": "1156",
         "title": "マイ\\nリトルポニー",
         "category": 1,
@@ -74,14 +66,6 @@
         "category": 1,
         "displayTime": "2026-12-08",
         "updatedAt": 1796633469,
-        "sticky": false
-      },
-      {
-        "cid": "9248",
-        "title": "常設スカウト\\n12.4更新",
-        "category": 1,
-        "displayTime": "2026-12-04",
-        "updatedAt": 1796188642,
         "sticky": false
       },
       {
