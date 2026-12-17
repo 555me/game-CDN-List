@@ -301,8 +301,33 @@
       ]
     },
     {
-      "Id": 12171,
+      "Id": 1217,
       "NoticeIndex": 1,
+      "NoticeType": 1,
+      "NoticeTitle": "延迟开服公告",
+      "NoticeSignature": "《异环》项目组",
+      "IsHot": false,
+      "DisplayBeginTime": "",
+      "DisplayEndedTime": "",
+      "NoticeContent": [
+        {
+          "Type": "Image",
+          "Content": {
+            "DisplayText": "",
+            "ImgUrl": "https://serverlist2-yh.wmupd.com/notice_test5/pic/guanfang.jpg"
+          }
+        },
+        {
+          "Type": "Text",
+          "Content": {
+            "DisplayText": "\n亲爱的鉴定师：\n\n《异环》原定于今日6:00-11:00进行的版本更新维护将延长，开服时间相应延迟，具体开服时间请留意后续官方公告。维护每延迟1小时将追加环石*100。\n\n● 补偿领取条件：2026年12月17日06:00前已创建角色的鉴定师\n● 发放时间：维护完成后通过游戏内邮件发放，请鉴定师注意及时领取\n\n由此给大家带来的不便，我们深表歉意。感谢各位鉴定师的理解与支持！"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 12171,
+      "NoticeIndex": 2,
       "NoticeType": 1,
       "NoticeTitle": "全新盲盒「露营环游记」",
       "NoticeSignature": "",
