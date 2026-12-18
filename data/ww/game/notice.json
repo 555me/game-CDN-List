@@ -489,6 +489,47 @@
   ],
   "activity": [
     {
+      "id": "50991",
+      "redDotVersion": 0,
+      "startTimeMs": 1797588000000,
+      "endTimeMs": 1798797600000,
+      "operateTimeMs": 1797578055000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channel": [
+        "56",
+        "18",
+        "161",
+        "19",
+        "57",
+        "215",
+        "216",
+        "301",
+        "167",
+        "56",
+        "30"
+      ],
+      "whiteList": [],
+      "red": 1,
+      "permanent": 0,
+      "timeWatermark": 0,
+      "content": "<div data-page-id=\"KLtEdju0socCBcxN4yic3w1Gnhd\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\">\n<div class=\"ace-line ace-line old-record-id-doxcnawdN8yMvb0RUkjs7pMakGd\">以此芬芳，坠入幻梦。</div>\n<div class=\"ace-line ace-line old-record-id-doxcnGRBmZwiyWiFQGV9LbdtH3g\">2026年12月18日18:00，旧梦凋零的百合系列周边预售开启！</div>\n<div class=\"ace-line ace-line old-record-id-doxcnrgf0uljLeuHHrioB67Sbug\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-doxcnwsFVSaJLRnuxxoJSeUpZVd\"><span style=\"color: rgb(196, 158, 85);\"><strong>✦上新情报✦ </strong></span></div>\n<div class=\"ace-line ace-line old-record-id-doxcnwsFVSaJLRnuxxoJSeUpZVd\">本次上新包含莉莉「花影拾梦」主题礼盒、莉莉晶石香薰、莉莉安眠眼罩、掌心团团主题毛绒玩偶、未名之梦系列周边、共鸣者服饰系列周边等内容。</div>\n<div class=\"ace-line ace-line old-record-id-doxcnzOluly7ljduUoS9QeLnSLb\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-doxcn6aHaQE14OsBQUZxy8dpsCc\">更多新品详细情报和活动内容，漂泊者可到店铺查看~</div>\n<div class=\"ace-line ace-line old-record-id-doxcnZErKLswa4LJevoWiMPA4ph\">点击快捷前往：<a href=\"browser:https://s.tb.cn/c.0xPvix\" target=\"_blank\" rel=\"noopener\" data-lark-is-custom=\"true\" data-token=\"0\" data-lang=\"0\">https://s.tb.cn/c.0xPvix</a></div>\n<div class=\"ace-line ace-line old-record-id-doxcnZErKLswa4LJevoWiMPA4ph\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-doxcnZErKLswa4LJevoWiMPA4ph\">\n<div data-page-id=\"KLtEdju0socCBcxN4yic3w1Gnhd\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\">\n<div class=\"ace-line ace-line old-record-id-doxcnRDGtFEgaLjKgfbymXLX0qf\">*图片仅供参考，请以实物为准。</div>\n</div>\n</div>\n<div class=\"ace-line ace-line old-record-id-doxcnZErKLswa4LJevoWiMPA4ph\">&nbsp;</div>\n<div class=\"ace-line ace-line old-record-id-doxcnZErKLswa4LJevoWiMPA4ph\"><img src=\"https://aki-gm-resources-back.aki-game.com/notice/image/QobrsZNQmzVEfbAO.jpg\" alt=\"\" width=\"900\" height=\"7963\"><img src=\"https://aki-gm-resources-back.aki-game.com/notice/image/OxPKXEcPDTVNFqXF.jpg\" alt=\"\" width=\"900\" height=\"6315\"><img src=\"https://aki-gm-resources-back.aki-game.com/notice/image/paRJORqPWHEfqVWZ.jpg\" alt=\"\" width=\"900\" height=\"13306\"><img src=\"https://aki-gm-resources-back.aki-game.com/notice/image/UwIkQlmjeyzCBFoY.jpg\" alt=\"\" width=\"900\" height=\"10509\"><img src=\"https://aki-gm-resources-back.aki-game.com/notice/image/NAoLlpNubFRoJnQm.jpg\" alt=\"\" width=\"1080\" height=\"10970\"></div>\n<div class=\"ace-line ace-line old-record-id-doxcnZErKLswa4LJevoWiMPA4ph\">&nbsp;</div>\n</div>",
+      "tabTitle": "鸣潮丨旧梦凋零的百合\n系列周边预售现已开启",
+      "tabBanner": "https://aki-gm-resources-back.aki-game.com/notice/image/hjWnROBGmpJIpncX.jpg",
+      "foldBanner": null,
+      "tag": 11,
+      "category": 4
+    },
+    {
       "id": "50951",
       "redDotVersion": 0,
       "startTimeMs": 1796983200000,
