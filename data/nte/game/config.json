@@ -1,47 +1,31 @@
 {
   "AppVersion": "0.0",
-  "ResVersion": "1.5.14",
+  "ResVersion": "1.6.7",
   "UpdateResVersion": "0.0",
-  "Section": "1.5",
+  "Section": "1.6",
   "UpdateBranchName": "publish_Updata",
-  "PreReleaseBranch": "PC_160_FHD",
-  "PreReleaseVersion": "1.6.3",
-  "PreReleaseStatus": "end",
-  "ResConfig": "eyJhcHBWZXJzaW9uIjoiMC4wIiwibWluVmVyc2lvbiI6IjAuMCIsImdhbWVSZXNVcmwiOlsiaHR0cHM6Ly95aGNkbjEud211cGQuY29tL2NsaWVudFJlcyIsImh0dHBzOi8veWhjZG4yLndtdXBkLmNvbS9jbGllbnRSZXMiXSwiZ2FtZUdldFNlcnZlckxpc3RVcmwiOlsiaHR0cHM6Ly95aGNkbjEud211cGQuY29tL2NsaWVudFJlcy9DQ0IxLVNlcnZlckxpc3Qvc2VydmVybGlzdF9oaHRlc3QuanNvbiIsImh0dHBzOi8veWhjZG4yLndtdXBkLmNvbS9jbGllbnRSZXMvQ0NCMS1TZXJ2ZXJMaXN0L3NlcnZlcmxpc3RfaGh0ZXN0Lmpzb24iXSwiYnJhbmNoTmFtZSI6IlBDXzE2MF9GSEQiLCJ1cGRhdGVCcmFuY2hOYW1lIjoicHVibGlzaF9VcGRhdGEiLCJhcHBJZCI6IjEyODkiLCJnYW1lVXBkYXRlQXNzZXRVcmwiOlsiaHR0cHM6Ly95aGNkbjEud211cGQuY29tL2NsaWVudFJlcyIsImh0dHBzOi8veWhjZG4yLndtdXBkLmNvbS9jbGllbnRSZXMiXX0=",
-  "ResSize": "84820370047",
-  "Hash": "cce879",
+  "ResSize": "56506655790",
+  "Hash": "5c09cf",
   "BaseVerson": {
     "@appVersion": "0.0",
     "Res": [
       {
-        "@section": "1.5",
-        "@version": "1.5.14",
+        "@section": "1.6",
+        "@version": "1.6.7",
         "@Tag": "baseTag",
-        "@ResSize": "84820370047"
-      },
-      {
-        "@section": "0.104",
-        "@version": "0.104.12",
-        "@Tag": "pakchunk104",
-        "@ResSize": "2224854217"
-      },
-      {
-        "@section": "0.103",
-        "@version": "0.103.12",
-        "@Tag": "pakchunk103",
-        "@ResSize": "2038280186"
-      },
-      {
-        "@section": "0.102",
-        "@version": "0.102.12",
-        "@Tag": "pakchunk102",
-        "@ResSize": "1912162347"
+        "@ResSize": "56506655790"
       },
       {
         "@section": "0.101",
-        "@version": "0.101.13",
-        "@Tag": "pakchunk101",
-        "@ResSize": "1989634531"
+        "@version": "0.101.6",
+        "@Tag": "ManageResTag",
+        "@ResSize": "12601761499"
+      },
+      {
+        "@section": "0.102",
+        "@version": "0.102.6",
+        "@Tag": "MoviesTag",
+        "@ResSize": "16587668160"
       }
     ]
   },
@@ -55,8 +39,8 @@
     "speed": "50",
     "maxThreadCnt": "5",
     "tagTaskThreadCnt": "2",
-    "diffHash": "7025caeb4273115fe616329c86ae1fa5",
-    "listHash": "f5d46bdbdeea8d9e0167efe4cd1889f7",
+    "diffHash": "bf442b84107249e80e132d93c8181172",
+    "listHash": "04e90e08e9a43b074a410fb6812a620f",
     "playAssetsTimeout": "20",
     "Devices": {
       "d": [
@@ -197,6 +181,6 @@
   "metadata": {
     "name": "config",
     "category": "nte/game",
-    "source_url": "https://yhcdn1.wmupd.com/clientRes/PC_150/Version/Windows/config.xml"
+    "source_url": "https://yhcdn1.wmupd.com/clientRes/PC_160_FHD/Version/Windows/config.xml"
   }
 }
