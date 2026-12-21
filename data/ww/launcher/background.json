@@ -1,12 +1,12 @@
 {
   "functionSwitch": 1,
-  "backgroundFile": "https://pcdownload-huoshan.aki-game.com/launcher/game/10003/G152/official/assets/background/20261106/f24920c847b24826a5fceee638508897.mp4",
+  "backgroundFile": "https://pcdownload-qcloud.aki-game.com/launcher/game/10004/G152/bilibili/assets/background/20261218/f34f7ec79a9f4e2fb549b279032193ec.mp4",
   "backgroundFileType": 2,
-  "firstFrameImage": "https://pcdownload-huoshan.aki-game.com/launcher/game/10003/G152/official/assets/background/20261106/a2263e6a30534a33a841a3ba52d3474f.webp",
-  "slogan": "https://pcdownload-huoshan.aki-game.com/launcher/game/10003/G152/official/assets/background/20261106/3e01d8ae43a545e88337ffa7a281302d.png",
+  "firstFrameImage": "https://pcdownload-qcloud.aki-game.com/launcher/game/10004/G152/bilibili/assets/background/20261218/0f9a6fa7490a4eb3a727af655271ee64.webp",
+  "slogan": "https://pcdownload-qcloud.aki-game.com/launcher/game/10004/G152/bilibili/assets/background/20261218/786ad6e26db04c7d99ce574c071de106.png",
   "metadata": {
     "name": "background",
     "category": "ww/launcher",
-    "source_url": "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher/game/10003_oLNgHF1CESo51DGHN2odtp40e3oI1HfZ/G152/official/background/5b3a2442a9fb4927a531069f602d304b/zh-Hans.json"
+    "source_url": "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher/game/10003_oLNgHF1CESo51DGHN2odtp40e3oI1HfZ/G152/official/background/55e70d83ec9d454ebb8d06e0cc2fc29c/zh-Hans.json"
   }
 }
