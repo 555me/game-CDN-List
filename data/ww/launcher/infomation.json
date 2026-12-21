@@ -7,14 +7,9 @@
       "functionSwitch": 1,
       "contents": [
         {
-          "content": "《鸣潮》3.8 版本创作激励计划",
-          "jumpUrl": "https://www.kurobbs.com/mc/post/1570074989083643904",
-          "time": "11-11"
-        },
-        {
-          "content": "【有奖活动】互助帮帮团 | 3.8版本答疑互助活动启动！",
-          "jumpUrl": "https://www.kurobbs.com/mc/post/1570093308598386688",
-          "time": "11-12"
+          "content": "《鸣潮》4.0 版本创作激励计划",
+          "jumpUrl": "https://www.kurobbs.com/mc/post/1583516611944751104",
+          "time": "12-21"
         }
       ]
     },
@@ -24,9 +19,14 @@
       "functionSwitch": 1,
       "contents": [
         {
-          "content": "【3.8版本】[角色/武器活动唤取・第二期]",
-          "jumpUrl": "https://www.kurobbs.com/mc/post/1575886154357231616",
-          "time": "12-02"
+          "content": "【4.0版本】[角色/武器活动唤取・第一阶段]",
+          "jumpUrl": "https://www.kurobbs.com/mc/post/1583557181281632256",
+          "time": "12-21"
+        },
+        {
+          "content": "[沉溺猩红夜色]角色活动唤取",
+          "jumpUrl": "https://www.kurobbs.com/mc/post/1583551314142396416",
+          "time": "12-21"
         }
       ]
     },
@@ -36,36 +36,42 @@
       "functionSwitch": 1,
       "contents": [
         {
-          "content": "档案回顾 | 宴江山——穗穗",
-          "jumpUrl": "https://www.kurobbs.com/mc/post/1574393529410326528",
-          "time": "12-01"
+          "content": "档案公开 | 欲染血壑——安娜",
+          "jumpUrl": "https://www.kurobbs.com/mc/post/1582782761968398336",
+          "time": "12-18"
         },
         {
-          "content": "档案回顾 | 苍翎响远音——秧秧·玄翎",
-          "jumpUrl": "https://www.kurobbs.com/mc/post/1574392301280690176",
-          "time": "11-30"
+          "content": "《寰宇人类注疏：群星交错》共鸣者展示 | 安娜",
+          "jumpUrl": "https://www.kurobbs.com/mc/post/1582864562369036288",
+          "time": "12-17"
         }
       ]
     }
   },
   "slideshow": [
     {
+      "url": "https://prod-alicdn-community.kurobbs.com/window/09d8416b29ac444f9bc6e84a4df8f6bc20261218.jpeg",
+      "jumpUrl": "https://www.bilibili.com/video/BV1hLUhzVEgE",
+      "md5": "44c7ec68c5e4e3dc95caf39957e3ee20",
+      "carouselNotes": "安娜战斗演示"
+    },
+    {
+      "url": "https://prod-alicdn-community.kurobbs.com/window/ab3b6a87955f4f6e832dd4a2b72e2cbf20261221.jpeg",
+      "jumpUrl": "https://www.bilibili.com/video/BV1JpUpziE3v",
+      "md5": "da5ae433bc8860f39f9c885f148e4388",
+      "carouselNotes": "安娜pv"
+    },
+    {
+      "url": "https://prod-alicdn-community.kurobbs.com/window/399b68ca09ec4c19943cd43c2de2375d20261211.png",
+      "jumpUrl": "https://www.bilibili.com/video/BV13PCxzUEV9",
+      "md5": "d8bdca547932251d211ae55a23a908c3",
+      "carouselNotes": "4.0PV"
+    },
+    {
       "url": "https://pcdownload-qcloud.aki-game.com/launcher/game/10003/G152/official/assets/news/20261214/49353ad1d5284fa1bda1c344f37b0241.png",
       "jumpUrl": "https://newfederation.kurogames-global.com/?source=official",
       "md5": "18d12a9ce4ae91e90c8567904e3f805a",
       "carouselNotes": "4.0H5活动"
-    },
-    {
-      "url": "https://prod-alicdn-community.kurobbs.com/window/63cd225746ad472d8706e676eb1f744720261130.jpeg",
-      "jumpUrl": "https://www.kurobbs.com/mc/post/1574794063759028224?enter_source=6",
-      "md5": "1450647d4de22f82879e4b589d4f6fcc",
-      "carouselNotes": "下半活动长图"
-    },
-    {
-      "url": "https://prod-alicdn-community.kurobbs.com/window/3738479612954ceca0c822068371abaa20261106.jpg",
-      "jumpUrl": "https://www.bilibili.com/video/BV1L44q6eEyt",
-      "md5": "5244c592a752cc708f6b57b8286f5e59",
-      "carouselNotes": "3.8版本pv"
     },
     {
       "url": "https://pcdownload-huoshan.aki-game.com/launcher/game/10003/G152/official/assets/news/20260905/b0c954fad05a45c88e3fbd99a8627e00.jpg",
