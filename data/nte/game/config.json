@@ -1,29 +1,29 @@
 {
   "AppVersion": "0.0",
-  "ResVersion": "1.6.8",
+  "ResVersion": "1.6.9",
   "UpdateResVersion": "0.0",
   "Section": "1.6",
   "UpdateBranchName": "publish_Updata",
-  "ResSize": "56486362047",
-  "Hash": "53582f",
+  "ResSize": "56601559903",
+  "Hash": "8a49e1",
   "BaseVerson": {
     "@appVersion": "0.0",
     "Res": [
       {
         "@section": "1.6",
-        "@version": "1.6.8",
+        "@version": "1.6.9",
         "@Tag": "baseTag",
-        "@ResSize": "56486362047"
+        "@ResSize": "56601559903"
       },
       {
         "@section": "0.101",
-        "@version": "0.101.7",
+        "@version": "0.101.8",
         "@Tag": "ManageResTag",
-        "@ResSize": "12598863284"
+        "@ResSize": "12594583192"
       },
       {
         "@section": "0.102",
-        "@version": "0.102.7",
+        "@version": "0.102.8",
         "@Tag": "MoviesTag",
         "@ResSize": "16587668160"
       }
@@ -39,8 +39,8 @@
     "speed": "50",
     "maxThreadCnt": "5",
     "tagTaskThreadCnt": "2",
-    "diffHash": "a6c31def7864a7799d806dc4e0fb1015",
-    "listHash": "7d7ef63bc426afa79e05afbd03278a70",
+    "diffHash": "1a3db97457c28a1a8e544fea3b25767b",
+    "listHash": "96e783575397ef3a38afb7e010d56941",
     "playAssetsTimeout": "20",
     "Devices": {
       "d": [
