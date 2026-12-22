@@ -5,6 +5,30 @@
   "data": {
     "list": [
       {
+        "cid": "1189",
+        "title": "忒斯特收藏系列\\n新裝限時上架",
+        "category": 1,
+        "displayTime": "2026-12-15",
+        "updatedAt": 1797912281,
+        "sticky": false
+      },
+      {
+        "cid": "6801",
+        "title": "新裝限時上架",
+        "category": 1,
+        "displayTime": "2026-12-15",
+        "updatedAt": 1797912215,
+        "sticky": false
+      },
+      {
+        "cid": "6802",
+        "title": "新裝限時上架",
+        "category": 1,
+        "displayTime": "2026-12-15",
+        "updatedAt": 1797912166,
+        "sticky": false
+      },
+      {
         "cid": "4990",
         "title": "常駐尋訪\\n限時機率提升",
         "category": 1,
