@@ -1,11 +1,40 @@
 {
   "game": [
     {
+      "id": "51016",
+      "redDotVersion": 0,
+      "startTimeMs": 1797885000000,
+      "endTimeMs": 1801513200000,
+      "operateTimeMs": 1797900162000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channel": [],
+      "whiteList": [],
+      "red": 1,
+      "permanent": 0,
+      "timeWatermark": 1,
+      "content": "<div data-zone-id=\"0\" data-line-index=\"0\" data-line=\"true\">亲爱的漂泊者：</div>\n<div data-zone-id=\"0\" data-line-index=\"1\" data-line=\"true\">为了帮助各位漂泊者更顺利地体验游戏，项目组将持续对游戏进行调整与优化，修复各类已知问题。期间造成的不便我们深表歉意，感谢漂泊者的支持与理解！</div>\n<div style=\"text-align: center;\" data-zone-id=\"0\" data-line-index=\"2\" data-line=\"true\"><span style=\"color: rgb(196, 158, 85);\">&gt;&gt;&gt;已知问题&lt;&lt;&lt;</span></div>\n<div style=\"text-align: left;\" data-zone-id=\"0\" data-line-index=\"2\" data-line=\"true\">\n<ul>\n<li data-zone-id=\"0\" data-line-index=\"0\" data-line=\"true\">在当前版本中，部分设备在更新补丁合成阶段有概率出现异常无响应的问题。该问题我们将在后续修复，如有遇到该问题的漂泊者，请重启游戏可临时解决。</li>\n<li data-zone-id=\"0\" data-line-index=\"2\" data-line=\"true\">在当前版本中，部分设备进入水下地图区域后，开启部分界面（如：系统终端界面等）时会出现界面内背景表现异常的问题。该问题我们将于后续版本修复，请漂泊者关注后续公告。</li>\n<li data-zone-id=\"0\" data-line-index=\"3\" data-line=\"true\">在当前版本中，存在在【共鸣者】界面内切换其他页签时，角色语音会异常中断的问题。该问题我们将于后续版本修复，请漂泊者关注后续公告。</li>\n<li data-zone-id=\"0\" data-line-index=\"4\" data-line=\"true\">在当前版本中，存在共鸣者「菲比」在和敌人【千傀重楼】的战斗中，施放共鸣技能【镜之环】时有概率出现【镜之环】生成位置异常的问题。该问题我们将于后续版本修复，请漂泊者关注后续公告。</li>\n</ul>\n</div>\n<div style=\"text-align: left;\" data-zone-id=\"0\" data-line-index=\"2\" data-line=\"true\">\n<div data-page-id=\"DWfGdfnLboZCOfxWfs1clB3rnVc\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\">&nbsp;</div>\n</div>\n<div data-zone-id=\"0\" data-line-index=\"3\" data-line=\"true\">如您有任何问题或任何建议，欢迎通过游戏内【反馈】功能或联系游戏外客服进行反馈，在漂泊者的建议和反馈下，项目组将不断调整优化游戏。再次感谢漂泊者的支持与理解，祝您游戏愉快！</div>\n<div style=\"text-align: right;\" data-zone-id=\"0\" data-line-index=\"4\" data-line=\"true\">《鸣潮》项目组</div>\n<div style=\"text-align: right;\" data-zone-id=\"0\" data-line-index=\"4\" data-line=\"true\">&nbsp;</div>",
+      "tabTitle": "4.0版本已知问题及更新说明",
+      "tabBanner": "https://aki-gm-resources-back.aki-game.com/notice/image/juxrrlVPKxCiSBMD.jpg",
+      "foldBanner": null,
+      "tag": 1,
+      "category": 1
+    },
+    {
       "id": "50976",
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -34,7 +63,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1813607999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -63,7 +92,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -92,7 +121,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801497599000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -121,7 +150,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1812571199000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -150,7 +179,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -179,7 +208,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -208,7 +237,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -237,7 +266,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -266,7 +295,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797300000000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -295,7 +324,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1790712000000,
       "endTimeMs": 1806422399000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -324,7 +353,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1766606400000,
       "endTimeMs": 1829678400000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -350,7 +379,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1766606400000,
       "endTimeMs": 1861300800000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -381,7 +410,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1766606400000,
       "endTimeMs": 1861300800000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -422,7 +451,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1766606400000,
       "endTimeMs": 1892822400000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -463,7 +492,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1766606400000,
       "endTimeMs": 1829678400000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -493,7 +522,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797588000000,
       "endTimeMs": 1798797600000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -534,7 +563,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1796983200000,
       "endTimeMs": 1798192800000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -575,7 +604,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1766606400000,
       "endTimeMs": 1861300800000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -616,7 +645,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1766606400000,
       "endTimeMs": 1829678400000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -655,7 +684,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1799891999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -684,7 +713,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1799891999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -713,7 +742,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1799891999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -742,7 +771,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1799891999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -771,7 +800,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1799891999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -800,7 +829,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1799891999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -829,7 +858,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -858,7 +887,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -887,7 +916,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -916,7 +945,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -945,7 +974,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -974,7 +1003,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -1003,7 +1032,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
@@ -1032,7 +1061,7 @@
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
       "endTimeMs": 1801511999000,
-      "operateTimeMs": 1797850800000,
+      "operateTimeMs": 1797900162000,
       "isToWebp": true,
       "platform": [
         1,
