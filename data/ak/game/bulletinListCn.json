@@ -109,14 +109,6 @@
         "sticky": false
       },
       {
-        "cid": "0492",
-        "title": "星星不愿入睡\\n活动即将开启",
-        "category": 1,
-        "displayTime": "2026-11-27",
-        "updatedAt": 1795506453,
-        "sticky": false
-      },
-      {
         "cid": "5686",
         "title": "PC端一键截图\\n功能使用声明",
         "category": 2,
@@ -159,7 +151,7 @@
     ],
     "popup": {
       "popupList": [],
-      "defaultPopup": "7563"
+      "defaultPopup": null
     }
   },
   "metadata": {
