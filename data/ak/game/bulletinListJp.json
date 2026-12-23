@@ -21,14 +21,6 @@
         "sticky": false
       },
       {
-        "cid": "2099",
-        "title": "データ更新\\nのお知らせ",
-        "category": 2,
-        "displayTime": "2026-12-23",
-        "updatedAt": 1798028911,
-        "sticky": false
-      },
-      {
         "cid": "3432",
         "title": "堕落者の\\n黒流樹海",
         "category": 1,
@@ -90,22 +82,6 @@
         "category": 1,
         "displayTime": "2026-12-11",
         "updatedAt": 1796897501,
-        "sticky": false
-      },
-      {
-        "cid": "6875",
-        "title": "スカウト\\n連合作戦",
-        "category": 1,
-        "displayTime": "2026-12-10",
-        "updatedAt": 1796634008,
-        "sticky": false
-      },
-      {
-        "cid": "3433",
-        "title": "イベント\\n危機契約#5",
-        "category": 1,
-        "displayTime": "2026-12-08",
-        "updatedAt": 1796633469,
         "sticky": false
       },
       {
