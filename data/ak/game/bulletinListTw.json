@@ -5,11 +5,27 @@
   "data": {
     "list": [
       {
+        "cid": "2026",
+        "title": "星願入箋\\n網頁活動開啟",
+        "category": 4,
+        "displayTime": "2026-12-23",
+        "updatedAt": 1798029011,
+        "sticky": false
+      },
+      {
+        "cid": "7653",
+        "title": "玲瓏心願\\n紀念活動開啟",
+        "category": 1,
+        "displayTime": "2026-12-23",
+        "updatedAt": 1798028869,
+        "sticky": false
+      },
+      {
         "cid": "4998",
         "title": "12月23日\\n閃斷更新",
         "category": 1,
         "displayTime": "2026-12-23",
-        "updatedAt": 1797993981,
+        "updatedAt": 1798028865,
         "sticky": false
       },
       {
