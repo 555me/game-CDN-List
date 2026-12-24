@@ -5,6 +5,14 @@
   "data": {
     "list": [
       {
+        "cid": "8380",
+        "title": "データ更新\\nのお知らせ",
+        "category": 2,
+        "displayTime": "2026-12-24",
+        "updatedAt": 1798076701,
+        "sticky": false
+      },
+      {
         "cid": "6873",
         "title": "星の願いを綴って",
         "category": 4,
