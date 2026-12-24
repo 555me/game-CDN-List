@@ -13,14 +13,6 @@
         "sticky": false
       },
       {
-        "cid": "3464",
-        "title": "12月24日\\n閃斷更新",
-        "category": 2,
-        "displayTime": "2026-12-24",
-        "updatedAt": 1798080097,
-        "sticky": false
-      },
-      {
         "cid": "2026",
         "title": "星願入箋\\n網頁活動開啟",
         "category": 4,
@@ -143,8 +135,7 @@
     ],
     "popup": {
       "popupList": [
-        "7653",
-        "3464"
+        "7653"
       ],
       "defaultPopup": "7653"
     }
