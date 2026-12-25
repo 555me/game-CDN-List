@@ -30,6 +30,35 @@
       "category": 1
     },
     {
+      "id": "51020",
+      "redDotVersion": 0,
+      "startTimeMs": 1798196400000,
+      "endTimeMs": 1799892000000,
+      "operateTimeMs": 1798192607000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channel": [],
+      "whiteList": [],
+      "red": 1,
+      "permanent": 0,
+      "timeWatermark": 0,
+      "content": "<div>\n<div data-zone-id=\"0\" data-line-index=\"0\" data-line=\"true\">亲爱的漂泊者：</div>\n<div data-zone-id=\"0\" data-line-index=\"1\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"2\" data-line=\"true\">4.0版本开服后，我们确认到【长迹伴行】回馈系统中的伴行积分较开服前异常增加，存在积分累计异常的情况。经排查，【长迹伴行】系统中的【获得5星共鸣者或武器】任务错误地将以下两类记录纳入了积分累计的计算：</div>\n<div data-zone-id=\"0\" data-line-index=\"3\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"4\" data-line=\"true\"><strong>【情况①】</strong>3.4版本至今，每次重复获取「漂泊者」以外的5星共鸣者角色时会被错误计入为200伴行积分。</div>\n<div data-zone-id=\"0\" data-line-index=\"5\" data-line=\"true\"><strong>【情况②】</strong>4.0版本更新后，系统将「漂泊者（衍射/湮灭/气动）」的【回音频段】获取记录错误地计入了伴行积分，此项最多可能被错误计入1800积分。</div>\n<div data-zone-id=\"0\" data-line-index=\"6\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"7\" data-line=\"true\">鉴于该异常问题的影响，我们预计自本公告发布之日起 10 个工作日内完成问题修复，并在修复期间同步核算异常积分。修复完成后，伴行积分将恢复正常累计，受影响的积分将根据核算结果更正。</div>\n<div data-zone-id=\"0\" data-line-index=\"8\" data-line=\"true\">对于修复前因积分异常而提前解锁的奖励，将按以下规则处理：</div>\n<div data-zone-id=\"0\" data-line-index=\"9\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"10\" data-line=\"true\"><strong>【已领取的奖励】</strong>将在修复后保留。后续积分再次达到该奖励的解锁要求时，该奖励将无法重复领取。</div>\n<div data-zone-id=\"0\" data-line-index=\"11\" data-line=\"true\"><strong>【尚未领取的奖励】</strong>更正后的积分若仍达到奖励解锁要求，可正常领取。若更正后的积分未达到要求，奖励将暂时无法领取，待后续积分达到要求后即可领取。</div>\n<div data-zone-id=\"0\" data-line-index=\"12\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"13\" data-line=\"true\">问题存续期间给漂泊者带来诸多不便，我们深表歉意。我们将在该问题的修复流程完全结束后发放补偿【星声*160】，发放时间及修复进度，将在「已知问题及更新公告」中进行告知。</div>\n<div data-zone-id=\"0\" data-line-index=\"14\" data-line=\"true\">感谢漂泊者对于《鸣潮》的支持与理解。</div>\n<div data-zone-id=\"0\" data-line-index=\"15\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"16\" data-line=\"true\">《鸣潮》项目组</div>\n<div data-zone-id=\"0\" data-line-index=\"16\" data-line=\"true\">&nbsp;</div>\n</div>",
+      "tabTitle": "关于【长迹伴行】伴行积分累计异常问题的修复安排",
+      "tabBanner": "https://aki-gm-resources-back.aki-game.com/notice/image/uVOwsCMbVJeqtUxW.jpg",
+      "foldBanner": null,
+      "tag": 1,
+      "category": 1
+    },
+    {
       "id": "51016",
       "redDotVersion": 1000260,
       "startTimeMs": 1797885000000,
