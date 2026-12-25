@@ -1,0 +1,139 @@
+{
+  "game": [
+    {
+      "id": "79",
+      "contentPrefix": [
+        "https://gm-admin-beta.nami-game.com/gamenotice/content/G290/601/79/"
+      ],
+      "red": 1,
+      "permanent": 0,
+      "startTimeMs": 1798104840000,
+      "endTimeMs": 1798423200000,
+      "isToWebp": true,
+      "platform": [
+        1
+      ],
+      "channel": [],
+      "whiteList": [],
+      "tabTitle": {
+        "zh-Hans": "「技术性测试」已知问题及更新说明",
+        "en": "「技术性测试」已知问题及更新说明"
+      },
+      "tabBanner": {}
+    }
+  ],
+  "activity": [
+    {
+      "id": "75",
+      "contentPrefix": [
+        "https://gm-admin-beta.nami-game.com/gamenotice/content/G290/601/75/"
+      ],
+      "red": 1,
+      "permanent": 0,
+      "startTimeMs": 1798097160000,
+      "endTimeMs": 1798701990000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "channel": [],
+      "whiteList": [],
+      "tabTitle": {
+        "zh-Hans": "「梦魇尽头」副本活动说明",
+        "en": "「梦魇尽头」副本活动说明"
+      },
+      "tabBanner": {
+        "zh-Hans": [
+          "https://gm-admin-beta.nami-game.com/notice/image/YgTURjRTfjQSiArJ.jpg"
+        ],
+        "en": [
+          "https://gm-admin-beta.nami-game.com/notice/image/dEhToPMbUegvFmbo.jpg"
+        ]
+      }
+    },
+    {
+      "id": "74",
+      "contentPrefix": [
+        "https://gm-admin-beta.nami-game.com/gamenotice/content/G290/601/74/"
+      ],
+      "red": 1,
+      "permanent": 0,
+      "startTimeMs": 1798097160000,
+      "endTimeMs": 1798788390000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "channel": [],
+      "whiteList": [],
+      "tabTitle": {
+        "zh-Hans": "「逐光踽行」活动说明",
+        "en": "「逐光踽行」活动说明"
+      },
+      "tabBanner": {}
+    },
+    {
+      "id": "73",
+      "contentPrefix": [
+        "https://gm-admin-beta.nami-game.com/gamenotice/content/G290/601/73/"
+      ],
+      "red": 1,
+      "permanent": 0,
+      "startTimeMs": 1798097160000,
+      "endTimeMs": 1798788390000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "channel": [],
+      "whiteList": [],
+      "tabTitle": {
+        "zh-Hans": "「燎原征程」活动说明",
+        "en": "「燎原征程」活动说明"
+      },
+      "tabBanner": {}
+    },
+    {
+      "id": "72",
+      "contentPrefix": [
+        "https://gm-admin-beta.nami-game.com/gamenotice/content/G290/601/72/"
+      ],
+      "red": 1,
+      "permanent": 0,
+      "startTimeMs": 1798097160000,
+      "endTimeMs": 1798788390000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "channel": [],
+      "whiteList": [],
+      "tabTitle": {
+        "zh-Hans": "「燃烧刻度」活动说明",
+        "en": "「燃烧刻度」活动说明"
+      },
+      "tabBanner": {}
+    }
+  ],
+  "metadata": {
+    "name": "noticeBeta",
+    "category": "nami/game",
+    "source_url": "https://gm-admin-beta.nami-game.com/gamenotice/G290/601/notice.json"
+  }
+}
