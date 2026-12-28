@@ -5,6 +5,14 @@
   "data": {
     "list": [
       {
+        "cid": "0547",
+        "title": "常駐尋訪\\n限時機率提升",
+        "category": 1,
+        "displayTime": "2026-12-29",
+        "updatedAt": 1793605438,
+        "sticky": false
+      },
+      {
         "cid": "9272",
         "title": "落葉逐火\\n復刻活動開啟",
         "category": 1,
@@ -74,22 +82,6 @@
         "category": 1,
         "displayTime": "2026-12-15",
         "updatedAt": 1797912166,
-        "sticky": false
-      },
-      {
-        "cid": "4990",
-        "title": "常駐尋訪\\n限時機率提升",
-        "category": 1,
-        "displayTime": "2026-12-15",
-        "updatedAt": 1793605377,
-        "sticky": false
-      },
-      {
-        "cid": "0546",
-        "title": "泡影蒼霆\\n限時活動開啟",
-        "category": 1,
-        "displayTime": "2026-12-09",
-        "updatedAt": 1796806176,
         "sticky": false
       },
       {
