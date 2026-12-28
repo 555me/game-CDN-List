@@ -31,7 +31,6 @@ URL_CONFIGS = [
           {"name":"config","cat":"nte/game","url":"https://yhcdn1.wmupd.com/clientRes/PC_160_FHD/Version/Windows/config.xml","custom_handler":"ntever"},
           {"name":"VersionManifest","cat":"dna/game","url":"https://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/VersionManifest.json"},
           {"name":"PreVersionManifest","cat":"dna/game","url":"https://pan01-1-eo.shyxhy.com/Packages/CN/WindowsNoEditor/PC_OBT_CN_Pub/PreVersionManifest.json"},
-          {"name":"noticeBeta","cat":"nami/game","url":"https://gm-admin-beta.nami-game.com/gamenotice/G290/601/notice.json"},
 
           {"name":"appearance_asset","cat":"dev","url":"https://mc-wuwatappo.kurogames-global.com/app/asset-json/appearance_asset.json"},
           {"name":"name-zh","cat":"dev","url":"https://mc-wuwatappo.kurogames-global.com/app/dict/zh.json"},
