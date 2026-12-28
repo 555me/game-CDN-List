@@ -5,19 +5,19 @@
   "data": {
     "list": [
       {
+        "cid": "1154",
+        "title": "中堅スカウト\\n12.29更新",
+        "category": 1,
+        "displayTime": "2026-12-29",
+        "updatedAt": 1798105133,
+        "sticky": false
+      },
+      {
         "cid": "5701",
         "title": "7周年\\n特別生放送",
         "category": 1,
         "displayTime": "2026-12-28",
         "updatedAt": 1798109609,
-        "sticky": false
-      },
-      {
-        "cid": "9246",
-        "title": "中堅スカウト\\n12.29更新",
-        "category": 1,
-        "displayTime": "2026-12-28",
-        "updatedAt": 1798105560,
         "sticky": false
       },
       {
@@ -98,14 +98,6 @@
         "category": 1,
         "displayTime": "2026-12-17",
         "updatedAt": 1797473618,
-        "sticky": false
-      },
-      {
-        "cid": "7628",
-        "title": "中堅スカウト\\n12.15更新",
-        "category": 1,
-        "displayTime": "2026-12-15",
-        "updatedAt": 1796986480,
         "sticky": false
       },
       {
