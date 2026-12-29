@@ -2,23 +2,27 @@
   "resources": [
     {
       "name": "main",
-      "version": "12641590-7",
-      "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/main/12641590-7_bYM6vVl5u35k1OF7/files"
+      "version": "13078852-8",
+      "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/main/13078852-8_SiWc6FhDI3rO9sjU/files"
     },
     {
       "name": "initial",
-      "version": "12641590-7",
-      "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/initial/12641590-7_JqEQMxc3OSMzRaSy/files"
+      "version": "13078852-8",
+      "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/initial/13078852-8_071A19t0CtXg3Xd1/files"
     }
   ],
   "configs": "{\"kick_flag\":true}",
-  "res_version": "initial_12641590-7_main_12641590-7",
+  "res_version": "initial_13078852-8_main_13078852-8",
   "patch_index_path": "",
   "domain": "https://beyond.hycdn.cn",
   "resource_keys": [
     {
       "key": "1d7d4",
-      "value": "+iVMK2dxGxBz3KMwhIn5mhNXIBWHpznr3Kegk6uNmqSs/pRivQCBzjmbEzUHqbCG6jRX/1bBOqzgdhbWxibixQ=="
+      "value": "dRGoF2k6H4TIRP9fGksWV+BhNQImw0IsJyHaETX16OZs9iSto9kkjOLoFMxIMdMR2vguRZg5m02Wtxu+zJznqw=="
+    },
+    {
+      "key": "1d7d6",
+      "value": "mZHditN56nZqnjFk/dLR2UPsLdRgLG9dlyXZAKMcIGGuc4ehxyLz661UBF1zaMM0tqYaCPdqNxK0feEvu8l8gQ=="
     }
   ],
   "metadata": {
