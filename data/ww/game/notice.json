@@ -204,6 +204,35 @@
       "category": 1
     },
     {
+      "id": "50984",
+      "redDotVersion": 0,
+      "startTimeMs": 1798599600000,
+      "endTimeMs": 1799870399000,
+      "operateTimeMs": 1798440473000,
+      "isToWebp": true,
+      "platform": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "channel": [],
+      "whiteList": [],
+      "red": 1,
+      "permanent": 0,
+      "timeWatermark": 0,
+      "content": "<div>\n<div data-zone-id=\"0\" data-line-index=\"0\" data-line=\"true\"><span style=\"color: rgb(173, 173, 173);\">新联邦是什么模样？简单的描述不足以定义它。</span></div>\n<div data-zone-id=\"0\" data-line-index=\"1\" data-line=\"true\"><span style=\"color: rgb(173, 173, 173);\">请你带上那些过去的相片，寻找它记录的风景，并用自己的双脚丈量新联邦，用自己的</span></div>\n<div data-zone-id=\"0\" data-line-index=\"2\" data-line=\"true\"><span style=\"color: rgb(173, 173, 173);\">眼睛记住新联邦的模样。</span></div>\n<div data-zone-id=\"0\" data-line-index=\"3\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"4\" data-line=\"true\"><span style=\"color: rgb(196, 158, 85);\"><strong>✦活动时间✦</strong></span></div>\n<div data-zone-id=\"0\" data-line-index=\"5\" data-line=\"true\">2026年12月31日04:00 ~ 2027年1月14日03:59（服务器时间）</div>\n<div data-zone-id=\"0\" data-line-index=\"6\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"7\" data-line=\"true\"><span style=\"color: rgb(196, 158, 85);\"><strong>✦奖励内容✦</strong></span></div>\n<div data-zone-id=\"0\" data-line-index=\"8\" data-line=\"true\">星声*400、特级共鸣促剂*9、特级能源核心*6、特级密音筒*6、凝素高级物资箱・新联邦*14、高级拾遗封装箱・新联邦*28、贝币*280000</div>\n<div data-zone-id=\"0\" data-line-index=\"9\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"10\" data-line=\"true\"><span style=\"color: rgb(196, 158, 85);\"><strong>✦开放条件✦</strong></span></div>\n<div data-zone-id=\"0\" data-line-index=\"11\" data-line=\"true\">联觉等级达到8级，并推进【潮汐任务】第五章・第一幕「锈骨的挽歌」至抵达旧伊甸。</div>\n<div data-zone-id=\"0\" data-line-index=\"12\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"13\" data-line=\"true\"><span style=\"color: rgb(196, 158, 85);\"><strong>✦活动说明✦</strong></span></div>\n<div data-zone-id=\"0\" data-line-index=\"14\" data-line=\"true\">- 活动开启后，洛瑟菈每天将会发送两份委托。</div>\n<div data-zone-id=\"0\" data-line-index=\"15\" data-line=\"true\">- 每份委托将附一份照片。参考洛瑟菈给出的照片，在地图上猜测照片拍摄的位置。猜测位置距离正确位置越近，得分越高。满分为100分，猜测次数不限，可多次猜测直至获得满分。</div>\n<div data-zone-id=\"0\" data-line-index=\"16\" data-line=\"true\">- 可以利用照片中的景物、拍摄朝向、线索等信息来协助猜测。</div>\n<div data-zone-id=\"0\" data-line-index=\"17\" data-line=\"true\">- 得到满分后，拍摄点将解锁。需实地前往拍照位置，使用深感相机复现照片场景，以完成委托。</div>\n<div data-zone-id=\"0\" data-line-index=\"18\" data-line=\"true\">&nbsp;</div>\n<div data-zone-id=\"0\" data-line-index=\"19\" data-line=\"true\">※该活动无法在联机状态下游玩。</div>\n<div data-zone-id=\"0\" data-line-index=\"19\" data-line=\"true\">&nbsp;</div>\n</div>",
+      "tabTitle": "[昔影寻踪]休闲活动",
+      "tabBanner": "https://aki-gm-resources-back.aki-game.com/notice/image/sHPGqQrawgyjvpvF.jpg",
+      "foldBanner": null,
+      "tag": 3,
+      "category": 2
+    },
+    {
       "id": "50978",
       "redDotVersion": 0,
       "startTimeMs": 1797883200000,
@@ -1401,7 +1430,7 @@
         },
         {
           "relatedNoticeId": 50984,
-          "relatedNoticeStatus": 2,
+          "relatedNoticeStatus": 1,
           "x1": "32.4306",
           "y1": "74.8096",
           "x2": "56.9076",
