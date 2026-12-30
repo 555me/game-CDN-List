@@ -11,16 +11,16 @@
     "pt-br": "",
     "th": "",
     "tw": "",
-    "zh": "1.0.6版本更新内容：\n\n1. 新增输入时随机发送表情功能\n2. 新增随机更换角色/配件功能\n3. 新增PS5手柄输入统计功能\n4. 新增莉莉、锁暝全系列角色和表情\n5. 新增更新预设功能\n6. 修复了一些已知问题\n\n版本更新期间可能出现短暂的连接中断，预计维护时间不超过 30 分钟，请耐心等待。感谢漂泊者的理解与支持！"
+    "zh": "1.0.7版本更新内容：\n1. 新增多设备登录功能，最多支持三台设备同时登录。\n2. 优化房主权限转移逻辑：当房主连续离线满 72小时后，系统自动将房主权限随机转移给房间内的其他成员。\n3. 修复了一些已知问题。\n版本更新期间可能出现短暂的连接中断，预计维护时间不超过 30 分钟，请耐心等待。感谢漂泊者的理解与支持！"
   },
   "platforms": {
     "windows-x86_64": {
-      "url": "https://mc-wuwatappo.kurogames-global.com/app/5d0e6cf8-5e1f-4d91-b03c-6ebc3c14506d/WuwaTappo-cn_1.0.6_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSnV4aU5ob1MxTGVHSWxTQi8xL052K2lJMlRJc2luTllIUm52VnhjZXZTVUFQb2hVNnVOcVJPREJPcEN5dzMvdVhzamRzS2IxYkZBQzcvQkhrUG1hMU91dGJzYytRREE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI4NDQzCWZpbGU6V3V3YVRhcHBvLWNuXzEuMC42X3g2NC1zZXR1cC5leGUKbHhlSWF6ZW5acWpmOXg3RjFoMzZDU3NPUUZ4cXg1MWdWZVFHYTN1SjZDcWQ0SVhMMlIwdE5WaHFwTi9NSHo4Yk9HdFcyTjFudVJ2UGpveDZET1BZQnc9PQo="
+      "url": "https://mc-wuwatappo.kurogames-global.com/app/1d026f88-ce21-4f51-8591-2ba9eb9c7a54/WuwaTappo-cn_1.0.7_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSnV4aU5ob1MxTFZyN1hmbjN5SDYrZyt3cEFnVkhybVMreDdna2x3MW1pcE0rbTcwRXA1YXVoV0FGc1N6aHZERndtbklMNWZjQndhMnZuNnN6S3RISFhIblpubWUrOUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ2MTgwCWZpbGU6V3V3YVRhcHBvLWNuXzEuMC43X3g2NC1zZXR1cC5leGUKY2ZTZzJCbzkzSEsxM1lNTldocmJhYjF3L0RqOGRRZm1MWWRxMEx4Ym4rSWV2V3dJa0d4MzFYMmVwTDk0bWwyVU1DRTVmbC94ek9naE9MN2hjem5rQmc9PQo="
     }
   },
-  "pub_date": "2026-12-01T02:07:02.000Z",
-  "version": "1.0.6",
+  "pub_date": "2026-12-30T02:07:19.000Z",
+  "version": "1.0.7",
   "metadata": {
     "name": "latest",
     "category": "dev",
