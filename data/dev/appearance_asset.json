@@ -6321,6 +6321,221 @@
         "my_offset_y": 0
       }
     },
+    "3230": {
+      "game_role_id": 1213,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/b2a2a8ee-8bd1-4ef6-8a2e-be12ede31087.png?v=1797992369165",
+      "offset_x": 5,
+      "offset_y": 10,
+      "my_offset_x": -5,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/6be80d25-ae0b-4404-9205-bf5c83073c30.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/7e0783db-8a5d-4459-abf2-1abcf6f5f0dd.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/d949de58-9394-4f4a-8fa5-869fae8335de.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/40d3d0b5-eab3-4422-82da-1e9128222f81.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/b51aa70c-57df-4df2-8a60-40906eca01da.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      }
+    },
+    "3236": {
+      "game_role_id": 1513,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/7be4a08e-ab6d-41d9-b266-2535480936c8.png?v=1797992369165",
+      "offset_x": 5,
+      "offset_y": 10,
+      "my_offset_x": -5,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/72117702-549d-4949-b74b-95e4e51c1faf.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/4ce56028-656d-4a2e-9511-23a09cf034ef.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/a7bb6ce5-c3d2-41ea-aba9-aa1c64014d5e.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/08bc0d33-efd5-4ebf-9277-fe6f4fb9276f.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/2bad69d6-f92f-49b5-a39a-86fb74c0b918.png?v=1797992369165",
+        "offset_x": 5,
+        "offset_y": 10,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      }
+    },
+    "3244": {
+      "game_role_id": 1213,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/3b31587f-8396-4d63-9ccb-5e74b745e484.png?v=1797993679292",
+      "offset_x": 0,
+      "offset_y": 8,
+      "my_offset_x": -5,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/80b9f649-08b4-4407-b5d2-ee09cb6b2cdb.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/a26d57a1-205d-43d9-9da6-2bc2ef1f00d0.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/62de3d39-3c3b-488f-bd4d-128350cd3760.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/89bb789d-bf83-4875-9e77-9f3b467409d1.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/3bc15a63-ef70-4a0d-b99f-4f269b4b4684.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      }
+    },
+    "3250": {
+      "game_role_id": 1513,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/947433c9-7573-45f6-b1c7-c1600c552bd8.png?v=1797993679292",
+      "offset_x": 0,
+      "offset_y": 8,
+      "my_offset_x": -5,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/effe45a3-646d-4ac5-abb3-933a01ecbc17.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/965f8beb-486b-42be-9ca4-cf39a355b57f.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/c50e5e8e-b679-445b-bf40-ff3bcb851709.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/e522bcba-1b5a-4cf6-9312-c099e7899e5f.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/9d8ceccc-26de-4945-ad83-38b1fec33d20.png?v=1797993679292",
+        "offset_x": 0,
+        "offset_y": 8,
+        "my_offset_x": -5,
+        "my_offset_y": 0
+      }
+    },
+    "3258": {
+      "game_role_id": 1213,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/e1d00a31-a846-41c4-aee8-fca12a92c809.png?v=1798526891373",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/a4ec4ea2-4af7-486a-987b-6a58738c6a69.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/407a42be-d992-47d7-9f31-39666d6474fd.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/a330263c-8e83-44db-8260-ecf9a64b0a58.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/5f0242d9-303c-4f8f-9bb6-4892a1e8ecd5.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/64264227-e42b-4b93-89b0-a06ecedf46b1.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      }
+    },
     "326": {
       "game_role_id": 1405,
       "url": "character/68515bf4-12e1-4f9e-b256-4cef70a3438e.png?v=1791272890921",
@@ -6364,6 +6579,135 @@
         "my_offset_y": -6
       }
     },
+    "3264": {
+      "game_role_id": 1513,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/5d12b7be-71a2-4011-9ce8-2240268ce7f5.png?v=1798526891373",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/183e72aa-102d-4ded-ad9d-2a706d2271ce.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/31e0c826-aa7e-4b62-a5b4-36c59237b461.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/f601a684-55c2-4448-a0ea-9884627d896c.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/6e4c24ef-f96d-44fa-bbda-06dfe3123f8b.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/9ade16c6-d11e-4a79-ae1d-b03bd403fdcb.png?v=1798526891373",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      }
+    },
+    "3285": {
+      "game_role_id": 1213,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/7985237c-c2b0-431f-b7f7-0d98618e17ab.png?v=1798526849287",
+      "offset_x": -2,
+      "offset_y": 16,
+      "my_offset_x": -4,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/f84463f5-138f-424a-8281-cb48572f5369.png?v=1798526849287",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/fe041879-9974-49f3-b81d-d771643216c8.png?v=1798526849287",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/b57fd712-f6df-4bd3-b3fe-9b6ea300e155.png?v=1798526849287",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/132d67ba-098b-4878-bbab-0d40423f1877.png?v=1798526849287",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/971d71c1-dbc6-4c09-b826-a7fdce7cf5f4.png?v=1798526849287",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      }
+    },
+    "3291": {
+      "game_role_id": 1513,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/1fa2be33-00d7-4887-807c-c9a7fc417f34.png?v=1797993042419",
+      "offset_x": -2,
+      "offset_y": 16,
+      "my_offset_x": -4,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/19ca5e9f-7ecc-4cc8-9013-1918f6efe60c.png?v=1797993042419",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/a68a4674-6c0a-4cbd-9f29-91f70f0319e2.png?v=1797993042419",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/b659e0ab-2057-4fd3-9b19-906f73d770c7.png?v=1797993042419",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/b6b93385-6e5d-4473-9752-971a45730a13.png?v=1797993042419",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/3016b359-6487-41d9-a06f-107a93a662f5.png?v=1797993042419",
+        "offset_x": -2,
+        "offset_y": 16,
+        "my_offset_x": -4,
+        "my_offset_y": 0
+      }
+    },
     "332": {
       "game_role_id": 1407,
       "url": "character/3f817f34-777c-453c-ac21-934a97fe60a9.png?v=1791272943701",
@@ -6405,6 +6749,135 @@
         "offset_y": 22,
         "my_offset_x": 0,
         "my_offset_y": -6
+      }
+    },
+    "3335": {
+      "game_role_id": 1213,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/ab0c8afa-b644-45af-bb21-6d5fcb0610a2.png?v=1798438607949",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/7007197c-6000-4d90-a810-603d0cd0b3b7.png?v=1798438607949",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/db2c1c6d-1280-49ce-8709-9de665a2db90.png?v=1798438607949",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/78021f5e-a1e3-4a77-bb90-7e166c4cd7ea.png?v=1798438607949",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/ae3c924f-cbee-40bf-b587-2ebb43ba8d47.png?v=1798438607949",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/6051cdaf-2411-4873-8744-e22d5d5bbdc7.png?v=1798450482723",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      }
+    },
+    "3341": {
+      "game_role_id": 1513,
+      "url": "https://kurowuwabuddy2602.test.modiarts.com/character/f76f4ff7-022b-4338-b51d-38990cc51fe9.png?v=1798438607949",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/1332d61f-8e7d-4495-8478-3b8a48209311.png?v=1798438607949",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/f1082395-52a3-49d2-99ee-986103e7479b.png?v=1798438607949",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/5f05f0c3-4bf5-45b8-8ec6-0401158e87bf.png?v=1798438607949",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/db791192-9097-4d85-845b-0de39efc1cae.png?v=1798438607949",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "https://kurowuwabuddy2602.test.modiarts.com/character/ef1d591a-c008-48af-a74a-8cf0028b682a.png?v=1798438607949",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      }
+    },
+    "3347": {
+      "game_role_id": 1108,
+      "url": "character/5f8c49df-7307-48ea-892d-b8136b2750ab.png?v=1798438630345",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0,
+      "body1": {
+        "url": "character/f7235efd-c2df-48b9-958e-1b0ecba10e18.png?v=1798438630345",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head1": {
+        "url": "character/00aa4d39-1911-4a02-ac97-693853aefb33.png?v=1798438630345",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body2": {
+        "url": "character/c00d1463-a810-4e73-8fec-5451e50517fe.png?v=1798438630345",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "head2": {
+        "url": "character/5fe1e88a-9a21-441a-9c60-ba2bdbb56a93.png?v=1798438630345",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
+      },
+      "body3": {
+        "url": "character/c100ac25-1c97-4a2f-a0a8-c9dd5b0cdef7.png?v=1798438630345",
+        "offset_x": 0,
+        "offset_y": 0,
+        "my_offset_x": 0,
+        "my_offset_y": 0
       }
     },
     "338": {
@@ -19401,6 +19874,105 @@
       "height_light_id": 3215,
       "game_role_id": 0,
       "url": "character_atlas/1c8c96c9-265a-4fa3-a99f-1cf8c6fd5fc6.png?v=1796036587551",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3238": {
+      "height_light_id": 3236,
+      "game_role_id": 0,
+      "url": "character_atlas/9ba1f5d0-accc-409c-86b0-38a96bd838b0.png?v=1797992387247",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3239": {
+      "height_light_id": 3230,
+      "game_role_id": 0,
+      "url": "character_atlas/c390e68f-f5b6-46e7-bcb0-41254ef90ab7.png?v=1797992387247",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3252": {
+      "height_light_id": 3250,
+      "game_role_id": 0,
+      "url": "character_atlas/a67b70fc-5cb1-4950-91c0-dfd05c8514e0.png?v=1797992863950",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3253": {
+      "height_light_id": 3244,
+      "game_role_id": 0,
+      "url": "character_atlas/1b28ca68-3f1d-4013-bc2a-f4736733a32c.png?v=1797992863950",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3266": {
+      "height_light_id": 3264,
+      "game_role_id": 0,
+      "url": "character_atlas/3b712ba2-78bd-428c-a0c6-85e152e6ff84.png?v=1798526919250",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3267": {
+      "height_light_id": 3258,
+      "game_role_id": 0,
+      "url": "character_atlas/b19e99d7-1436-4a99-80b7-a447cd840119.png?v=1798526919250",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3294": {
+      "height_light_id": 3291,
+      "game_role_id": 0,
+      "url": "character_atlas/6e2f14dd-3f4b-41e3-8323-63d32ef789f3.png?v=1797993058698",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3295": {
+      "height_light_id": 3285,
+      "game_role_id": 0,
+      "url": "character_atlas/299d1cde-0850-467a-a5a4-75bd0197aaa3.png?v=1798526861622",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3332": {
+      "height_light_id": 3341,
+      "game_role_id": 0,
+      "url": "character_atlas/9ec3d5d1-6cae-4722-a002-642f7fda4897.png?v=1798438590230",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3333": {
+      "height_light_id": 3335,
+      "game_role_id": 0,
+      "url": "character_atlas/e67c1408-fecf-414b-afa6-f08f78e44d0e.png?v=1798438590230",
+      "offset_x": 0,
+      "offset_y": 0,
+      "my_offset_x": 0,
+      "my_offset_y": 0
+    },
+    "3352": {
+      "height_light_id": 3347,
+      "game_role_id": 0,
+      "url": "character_atlas/47be35cc-b3c1-4fd4-b427-d298a89aadd5.png?v=1798438642859",
       "offset_x": 0,
       "offset_y": 0,
       "my_offset_x": 0,
