@@ -5,6 +5,14 @@
   "data": {
     "list": [
       {
+        "cid": "1171",
+        "title": "版本更新日程\\n#8期",
+        "category": 4,
+        "displayTime": "2026-12-31",
+        "updatedAt": 1798685464,
+        "sticky": false
+      },
+      {
         "cid": "0547",
         "title": "常駐尋訪\\n限時機率提升",
         "category": 1,
